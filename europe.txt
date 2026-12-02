@@ -260,7 +260,9 @@ Abdülkadir Ömür|M|39a
 Abdülkadir Şakşak|M|8a
 Abdülkerim Bardakcı|D|119ecs
 Abdülkerim Kılıç|M|1a
+Abedi Pelé|M|100ea
 Abel Aguilar|M|10a
+Abel Balbo|F|200xg
 Abel Bretones|D|35ecs
 Abel Buades|M|1a
 Abel Ferreira|D|95ecs
@@ -280,6 +282,7 @@ Abel Suárez|M|0a
 Abel Tamata|D|25ecs
 Abel Valenzuela|D|10ecs
 Abel Xavier|D|17dcs
+Abelardo Fernández|D|150xcs
 Abiola Dauda|F|167g
 Ablie Jallow|M|16a
 Abou Ba|M|7a
@@ -1047,6 +1050,7 @@ Aladji Bamba|M|1a
 Alaeddine Yahia|D|71ecs
 Alagie Sanyang|F|66g
 Alain Arroyo|F|86g
+Alain Boghossian|M|30ea
 Alain Bono|M|0a
 Alain Cantareil|D|40ecs
 Alain Eizmendi|F|37g
@@ -1231,6 +1235,7 @@ Alberto Frison|G|40cs
 Alberto Galuppo|D|48ecs
 Alberto García|G|79cs
 Alberto Gerbo|M|22a
+Alberto Gilardino|F|200xg
 Alberto Giuliatto|D|50ecs
 Alberto González|G|3cs
 Alberto Grassi|M|6a
@@ -1317,6 +1322,7 @@ Aldo Duscher|M|8a
 Aldo Firicano|D|78ecs
 Aldo Florenzi|M|7a
 Aldo One|D|38ecs
+Aldo Serena|F|150xg
 Aldo Simoncini|G|125cs
 Aldo Swager|G|14cs
 Aldom Deuro|M|0a
@@ -1581,6 +1587,7 @@ Ales Pikl|M|13a
 Ales Schuster|D|50ecs
 Alessandro Agostini|D|104ecs
 Alessandro Albanese|F|9g
+Alessandro Altobelli|F|200xg
 Alessandro Arena|F|25g
 Alessandro Arioli|F|24g
 Alessandro Armenise|D|52ecs
@@ -2382,6 +2389,7 @@ Alioune Ndoye|F|52g
 Alioune Touré|F|8g
 Alireza Beiranvand|G|170cs
 Alireza Jahanbakhsh|F|94g
+Alisson Becker|G|200xcs
 Alisson Farias|F|31g
 Alisson Safira|F|66g
 Alisson Santos|F|15g
@@ -2543,6 +2551,7 @@ Amancio Amaro|F|155xg
 Amando Lapage|D|11ecs
 Amani Richards|F|29g
 Amankwah Forson|M|21a
+Amantino Mancini|F|80xg
 Amar Begic|M|9a
 Amar Catic|F|22g
 Amar Dedić|D|51ecs
@@ -3021,6 +3030,7 @@ Andreas Karo|D|31ecs
 Andreas Katsantonis|F|32g
 Andreas Korte|D|35ecs
 Andreas Kuen|M|47a
+Andreas Köpke|G|200xcs
 Andreas Lambertz|M|42a
 Andreas Lampropoulos|M|16a
 Andreas Landgren|D|64ecs
@@ -3038,6 +3048,7 @@ Andreas Maxsø|D|86ecs
 Andreas Melanarkitis|D|1ecs
 Andreas Murbeck|D|25ecs
 Andreas Myklebust|M|1a
+Andreas Möller|M|150ea
 Andreas Müller|M|7a
 Andreas Nibe|M|48a
 Andreas Niniadis|M|13a
@@ -3582,6 +3593,7 @@ Angelo Casadei|G|31cs
 Angelo Cijntje|D|29ecs
 Angelo Corsi|D|98ecs
 Angelo Danotti|D|52ecs
+Angelo Di Livio|M|40ea
 Angelo Fulgini|M|25a
 Angelo Gattermayer|F|42g
 Angelo Gregorio|D|37ecs
@@ -3589,6 +3601,7 @@ Angelo Ndreçka|D|41ecs
 Angelo Nolé|F|118g
 Angelo Ogbonna|D|132ecs
 Angelo Palombo|M|26a
+Angelo Peruzzi|G|200xcs
 Angelo Preciado|D|23ecs
 Angelo Raso|D|56ecs
 Angelo Rea|D|32ecs
@@ -3925,6 +3938,7 @@ Antonio Barijho|F|60g
 Antonio Barragán|D|96ecs
 Antonio Barreca|D|48ecs
 Antonio Bazdaric|M|1a
+Antonio Benarrivo|D|150xcs
 Antonio Bernardi|F|30g
 Antonio Blanco|M|6a
 Antonio Boccadamo|M|27a
@@ -3941,6 +3955,7 @@ Antonio Candreva|F|106g
 Antonio Caracciolo|D|127ecs
 Antonio Cardore|M|14a
 Antonio Casas|F|55g
+Antonio Cassano|F|150xg
 Antonio Cañadas|F|52g
 Antonio Chimenti|G|129cs
 Antonio Cinelli|M|25a
@@ -4210,6 +4225,7 @@ Ariel Harush|G|137cs
 Ariel Montenegro|M|8a
 Ariel Mosor|D|56ecs
 Ariel Nahuelpán|F|155g
+Ariel Ortega|F|100xg
 Ariel Rosada|M|8a
 Arif Bostancı|F|6g
 Arif Boşluk|D|37ecs
@@ -4875,6 +4891,7 @@ Azzeddine Toufiqui|M|10a
 Azzedine Dkidak|F|31g
 Azzedine Hatim|D|2ecs
 Azzedine Ounahi|M|11a
+Aílton Gonçalves|F|200xg
 Aïman Maurer|M|8a
 Aïmane Jaddi|M|2a
 Aïmen Demai|M|29a
@@ -5153,6 +5170,7 @@ Bashkim Ajdini|D|80ecs
 Bashkim Kadrii|F|77g
 Basil Stillhart|D|77ecs
 Basil Tuma|F|4g
+Basile Boli|D|150xcs
 Basile Vroninks|D|6ecs
 Basile de Carvalho|F|80g
 Basit Ahmed|F|4g
@@ -5875,6 +5893,7 @@ Bobo Sollander|D|14ecs
 Bobur Abdikholikov|F|97g
 Bocundji Ca|M|4a
 Bodi Brusselers|M|2a
+Bodo Illgner|G|200xcs
 Bogdan Apostu|F|39g
 Bogdan Biloshevskyi|M|0a
 Bogdan Boychuk|F|22g
@@ -6985,12 +7004,14 @@ Carlos Rubén|M|3a
 Carlos Ruiz|D|116ecs
 Carlos Salcedo|D|83ecs
 Carlos Salcido|D|170ecs
+Carlos Santillana|F|200xg
 Carlos Selfa|M|0a
 Carlos Silvio|F|165g
 Carlos Soler|M|41a
 Carlos Sánchez|M|12a
 Carlos Tevez|F|295g
 Carlos Tomás|D|22ecs
+Carlos Valderrama|M|100ea
 Carlos Valverde|F|59g
 Carlos Vela|F|191g
 Carlos Viana|M|0a
@@ -7238,6 +7259,7 @@ Charlie McCann|M|19a
 Charlie McNeill|F|55g
 Charlie Miller|M|17a
 Charlie Mulgrew|D|181ecs
+Charlie Nicholas|F|150xg
 Charlie Owens|M|2a
 Charlie Patiño|M|13a
 Charlie Pavey|D|0ecs
@@ -7680,6 +7702,7 @@ Christoph Kobleder|D|83ecs
 Christoph Kramer|M|23a
 Christoph Menz|D|30ecs
 Christoph Messerer|M|14a
+Christoph Metzelder|D|150xcs
 Christoph Moritz|M|10a
 Christoph Müller|G|111cs
 Christoph Preuß|M|12a
@@ -7958,6 +7981,7 @@ Cláudio Caçapa|D|3dcs
 Cláudio Pitbull|F|61g
 Cláudio Ramos|G|84cs
 Cláudio Silva|D|38ecs
+Cláudio Taffarel|G|150xcs
 Cláudio Winck|D|72ecs
 Cléber Monteiro|M|3a
 Cléber Reis|D|52ecs
@@ -8506,6 +8530,7 @@ Dabao Yu|D|33ecs
 Dadi Dodou Gaye|D|24ecs
 Dadi Mayuma|M|0a
 Dadie Mayila|D|21ecs
+Dado Pršo|F|100xg
 Dadá Belmonte|F|21g
 Dael Fry|D|84ecs
 Dagur Dan Thórhallsson|D|29ecs
@@ -8712,6 +8737,7 @@ Dani Bolt|D|24ecs
 Dani Borges|M|1a
 Dani Calvo|D|121ecs
 Dani Carril|D|23ecs
+Dani Carvajal|D|200xcs
 Dani Castellano|D|74ecs
 Dani Ceballos|M|31a
 Dani Clavijo|M|1a
@@ -9117,6 +9143,7 @@ Daniele Mannini|M|47a
 Daniele Marino|D|46ecs
 Daniele Martinelli|D|70ecs
 Daniele Martinetti|F|79g
+Daniele Massaro|F|100xg
 Daniele Mattielig|M|2a
 Daniele Mignanelli|D|110ecs
 Daniele Montevago|F|57g
@@ -9241,6 +9268,7 @@ Danny Bakker|D|57ecs
 Danny Batth|D|183ecs
 Danny Bejarano|M|6a
 Danny Blanchflower|M|30xg
+Danny Blind|D|200xcs
 Danny Blum|F|58g
 Danny Boffin|M|48a
 Danny Buijs|M|25a
@@ -9416,6 +9444,7 @@ Dario Del Fabro|D|56ecs
 Dario Dumic|D|88ecs
 Dario Gebuhr|D|38ecs
 Dario Giacomarro|M|11a
+Dario Hübner|F|300xg
 Dario Kreiker|M|7a
 Dario Kresic|G|58cs
 Dario Levanto|M|0a
@@ -9481,6 +9510,7 @@ Darko Kovacevic|F|4pg
 Darko Lazović|M|76a
 Darko Lukanovic|F|36g
 Darko Nejasmic|M|6a
+Darko Pančev|F|150xg
 Darko Pivaljević|F|97g
 Darko Todorovic|D|41ecs
 Darko Tofiloski|G|95cs
@@ -9607,6 +9637,7 @@ David Aganzo|F|95g
 David Ajiboye|F|29g
 David Alaba|D|244ecs
 David Alba|D|66ecs
+David Albelda|M|30ea
 David Amigo|F|10g
 David Amoo|F|57g
 David Andersson|G|10cs
@@ -10341,6 +10372,7 @@ Demba Traoré|D|13ecs
 Dembo Sylla|D|19ecs
 Demeaco Duhaney|D|27ecs
 Demetri Mitchell|M|17a
+Demetrio Albertini|M|50ea
 Demir Mermerci|M|0a
 Demir Yavuz|M|0a
 Demiro Pozzebon|F|73g
@@ -10734,6 +10766,7 @@ Diego Forlán|F|273g
 Diego Fornari|D|24ecs
 Diego Fumaça|M|3a
 Diego Fuoli|G|42cs
+Diego Fuser|M|50ea
 Diego Galeano|F|5g
 Diego Garay|M|4a
 Diego García|F|37g
@@ -10771,6 +10804,7 @@ Diego Mateo|M|10a
 Diego Maurício|F|112g
 Diego Maínz|D|79ecs
 Diego Medeiros|M|20a
+Diego Milito|F|250xg
 Diego Miranda|F|28g
 Diego Montiel|M|36a
 Diego Morales|M|60a
@@ -10796,6 +10830,7 @@ Diego Pugno|F|23g
 Diego Pérez|M|14a
 Diego Raposo|F|8g
 Diego Reyes|D|113ecs
+Diego Ribas|M|100ea
 Diego Ribera|F|17g
 Diego Rico|D|114ecs
 Diego Rigonato|M|63a
@@ -10814,6 +10849,7 @@ Diego Segura|M|0a
 Diego Seoane|D|62ecs
 Diego Silva Reis|F|44g
 Diego Silva|D|25ecs
+Diego Simeone|M|60ea
 Diego Snepvangers|F|19g
 Diego Souza|F|269g
 Diego Suárez|F|57g
@@ -10836,6 +10872,7 @@ Diego Ângelo|D|96ecs
 Dieter Dever|D|3ecs
 Dieter Elsneg|M|37a
 Dieter Frey|D|38ecs
+Dieter Hoeneß|F|150xg
 Dieter Paucken|G|134cs
 Dieter Van Tornhout|F|48g
 Dietmar Hamann|M|45a
@@ -11255,6 +11292,7 @@ Domingo Blanco|F|15g
 Domingo Cisma|D|61ecs
 Domingos Andrade|M|2a
 Domingos Duarte|D|97ecs
+Domingos Paciência|F|150xg
 Domingos Quina|M|7a
 Dominic Adiyiah|F|41g
 Dominic Ballard|F|0pg
@@ -11692,6 +11730,7 @@ Eamonn Brophy|F|69g
 Earl Barrett|D|166ecs
 Easah Suliman|D|38ecs
 Easton Ongaro|F|49g
+Ebbe Sand|F|150xg
 Ebbe Wenting|M|0a
 Ebby Nelson-Addy|M|2a
 Ebenezer Akinsanmiro|M|6a
@@ -11748,6 +11787,7 @@ Eden Hazard|F|167g
 Eden Massouema|M|2a
 Eder Díez|F|57g
 Ederson Fofonka|F|68g
+Ederson Moraes|G|200xcs
 Ederson Tormena|M|4a
 Edgar Abreu|M|3a
 Edgar Alcañiz|M|0a
@@ -12278,6 +12318,7 @@ Emeric Dudouit|D|53ecs
 Emerse Faé|M|0pa
 Emerson Deocleciano|F|53g
 Emerson Hyndman|M|10a
+Emerson Palmieri|D|80xcs
 Emerson Pata|F|4g
 Emerson Pereira|M|0a
 Emerson Rodríguez|F|21g
@@ -12635,6 +12676,7 @@ Enrico Baldini|F|38g
 Enrico Bearzotti|M|12a
 Enrico Brignola|F|28g
 Enrico Celeghin|M|18a
+Enrico Chiesa|F|170xg
 Enrico Cotza|M|1a
 Enrico Crescenzi|M|0a
 Enrico De Micheli|M|0a
@@ -12685,6 +12727,7 @@ Enzo Crombez|G|8cs
 Enzo Ebosse|D|36ecs
 Enzo El Fattahi|D|17ecs
 Enzo Fernández|M|43a
+Enzo Francescoli|F|200xg
 Enzo Gaggi|M|7a
 Enzo Genton|D|5ecs
 Enzo Grothe|F|8g
@@ -13149,6 +13192,7 @@ Eul-yong Lee|M|22a
 Eunan O'Kane|M|1pa
 Eupremio Carruezzo|F|177g
 Euse Monzó|D|20ecs
+Eusébio da Silva|F|600xg
 Eusébio|F|520xg
 Evan Chevalier|F|6g
 Evan Ferguson|F|36g
@@ -13903,8 +13947,10 @@ Fernando Chagas|M|1a
 Fernando Chalana|M|40xg
 Fernando Coniglio|F|63g
 Fernando Costanza|M|19a
+Fernando Couto|D|150xcs
 Fernando Cuerda|D|9ecs
 Fernando Cáceres|D|98ecs
+Fernando De Napoli|M|40ea
 Fernando Derveld|D|50ecs
 Fernando Dickes|G|16cs
 Fernando Ferreira|M|14a
@@ -13913,6 +13959,7 @@ Fernando Forestieri|F|138g
 Fernando Gabriel|M|30a
 Fernando Gaúcho|F|17g
 Fernando Godoy|M|11a
+Fernando Gomes|F|300xg
 Fernando Gorriarán|M|53a
 Fernando Guerrero|F|0g
 Fernando Henrique|M|2a
@@ -14502,6 +14549,7 @@ Francesco Millesi|F|46g
 Francesco Modesto|D|55ecs
 Francesco Montervino|M|13a
 Francesco Morga|F|49g
+Francesco Moriero|M|40ea
 Francesco Nicastro|F|138g
 Francesco Nunziatini|M|7a
 Francesco Orlando|F|25g
@@ -14744,6 +14792,7 @@ Frank Wiafe|F|27g
 Frank Wiblishauser|D|55ecs
 Frank Wolf|M|9a
 Frank Yallop|D|4dcs
+Frank de Boer|D|200xcs
 Frank van Kouwen|D|66ecs
 Frank van der Struijk|D|39ecs
 Frank van der Zwan|F|3g
@@ -15038,6 +15087,7 @@ Gabriel Araújo|D|37ecs
 Gabriel Barbosa|F|45g
 Gabriel Barès|M|8a
 Gabriel Batista|G|55cs
+Gabriel Batistuta|F|300xg
 Gabriel Bispo|M|7a
 Gabriel Bordi|F|10g
 Gabriel Boschilia|M|25a
@@ -15653,6 +15703,7 @@ Gerald Schröder|M|2a
 Gerald Sibon|F|144g
 Gerald Sithole|F|2g
 Gerald Taylor|D|2ecs
+Gerald Vanenburg|M|80ea
 Geraldo Antonio|F|11g
 Geraldo Bajrami|D|25ecs
 Geraldo Hoogvliets|D|4ecs
@@ -15667,6 +15718,7 @@ Gerard Hernández|M|0a
 Gerard Kocks|M|6a
 Gerard López|M|9a
 Gerard Martín|D|35ecs
+Gerard Moreno|F|180xg
 Gerard Oliva|F|69g
 Gerard Piqué|D|274ecs
 Gerard Valentín|D|83ecs
@@ -15877,6 +15929,7 @@ Gianluca Luppi|D|57ecs
 Gianluca Mancini|D|121ecs
 Gianluca Nicco|M|35a
 Gianluca Nucera|M|0a
+Gianluca Pagliuca|G|200xcs
 Gianluca Parodi|D|19ecs
 Gianluca Pegolo|G|114cs
 Gianluca Pessotto|D|117ecs
@@ -16084,6 +16137,7 @@ Giorgos Donis|M|2pa
 Giorgos Karagounis|M|0pa
 Giorgos Pavlidis|M|2a
 Giotto Morandi|M|28a
+Giovane Élber|F|250xg
 Giovani Bamba|M|9a
 Giovani Lo Celso|M|45a
 Giovani Versini|F|18g
@@ -16234,6 +16288,7 @@ Giuseppe Ruggiero|M|15a
 Giuseppe Scalera|D|16ecs
 Giuseppe Sculli|F|61g
 Giuseppe Sibilli|M|28a
+Giuseppe Signori|F|220xg
 Giuseppe Stancampiano|G|108cs
 Giuseppe Statella|M|24a
 Giuseppe Taglialatela|G|120cs
@@ -16544,6 +16599,7 @@ Grégory Carmona|M|0a
 Grégory Cerdan|D|48ecs
 Grégory Christ|M|34a
 Grégory Coelho|D|22ecs
+Grégory Coupet|G|250xcs
 Grégory Dufrennes|M|1a
 Grégory Duruz|D|52ecs
 Grégory Gendrey|M|6a
@@ -16587,6 +16643,7 @@ Gui Meira|M|5a
 Gui Ramos|D|33ecs
 Gui Silva|F|1g
 Guido Bennati|M|1a
+Guido Buchwald|D|150xcs
 Guido Budziak|G|13cs
 Guido Burgstaller|F|196g
 Guido Carrillo|F|106g
@@ -16771,6 +16828,7 @@ Gustavo Sá|M|15a
 Gustavo Varela|M|18a
 Gustavo Veronesi|D|21ecs
 Gustavo Viera|F|8g
+Guti Hernández|M|100ea
 Guus Beaumont|M|23a
 Guus Gertsen|D|16ecs
 Guus Hupperts|F|44g
@@ -17101,6 +17159,7 @@ Hanno Behrens|M|32a
 Hannu Tihinen|D|2ecs
 Hans Christian Bernat|G|47cs
 Hans Cornelis|D|90ecs
+Hans Gillhaus|F|120xg
 Hans Hateboer|D|90ecs
 Hans Henrik Andreasen|M|28a
 Hans Høllsberg|D|20ecs
@@ -17334,6 +17393,7 @@ Hee-chan Hwang|F|88g
 Heidar Helguson|F|130xg
 Heiko Butscher|D|84ecs
 Heiko Gerber|D|42ecs
+Heiko Herrlich|F|100xg
 Heiko Petersen|D|9ecs
 Heiko Schwarz|M|13a
 Heine Gikling Bruseth|M|3a
@@ -18083,6 +18143,7 @@ Igor Plotko|M|29a
 Igor Postonjski|M|26a
 Igor Potimkov|G|3cs
 Igor Prodan|F|75g
+Igor Protti|F|200xg
 Igor Radovanovic|F|49g
 Igor Radrezza|M|43a
 Igor Ribeiro|D|9ecs
@@ -18422,6 +18483,7 @@ Isak Vådebu|D|5ecs
 Isaque Gavioli|D|9ecs
 Isaías Delpupo|M|7a
 Isaías Sánchez|M|20a
+Isco Alarcón|M|90ea
 Ishak Belfodil|F|98g
 Ishan Kort|G|9cs
 Ishaq Abdulrazak|M|9a
@@ -18830,6 +18892,7 @@ Iván Rossi|M|4a
 Iván Rubio|M|0a
 Iván Sánchez|F|39g
 Iván Villar|G|46cs
+Iván Zamorano|F|250xg
 Iván Zarandona|M|2a
 Iván de la Peña|M|44a
 Iwan Axwijk|D|4ecs
@@ -20024,6 +20087,7 @@ Javier Farinós|M|26a
 Javier Flaño|D|96ecs
 Javier Garrido|D|98ecs
 Javier Gurrutxaga|D|42ecs
+Javier Hernández|F|200xg
 Javier Jiménez|G|1cs
 Javier López|M|0a
 Javier Malagueño|D|47ecs
@@ -20276,6 +20340,7 @@ Jeff Whitley|M|4pa
 Jeff Yoo|F|0g
 Jefferson De Souza|F|15g
 Jefferson Encada|D|6ecs
+Jefferson Farfán|F|100xg
 Jefferson Formigão|D|34ecs
 Jefferson Lerma|M|18a
 Jefferson Montero|F|35g
@@ -20530,6 +20595,7 @@ Jessy Moulin|G|38cs
 Jessy Pi|M|14a
 Jessé Hautier|F|43g
 Jesurun Rak-Sakyi|F|55g
+Jesé Rodríguez|F|40xg
 Jesús Alfaro|M|41a
 Jesús Areso|D|62ecs
 Jesús Belza|D|6ecs
@@ -20734,6 +20800,7 @@ Joakim Persson|D|21ecs
 Joakim Runnemo|M|37a
 Joakim Våge Nilsen|M|31a
 Joan Campins|D|32ecs
+Joan Capdevila|D|150xcs
 Joan Femenías|G|53cs
 Joan García|G|27cs
 Joan González|M|7a
@@ -20767,6 +20834,7 @@ Joaquín Panichelli|F|28g
 Joaquín Pereyra|M|29a
 Joaquín Sorribas|M|0a
 Joaquín Sosa|D|9ecs
+Joaquín Sánchez|M|120ea
 Joaquín Torres|F|19g
 Joaquín Zeballos|F|64g
 Joaquín del Moral|D|10ecs
@@ -21031,6 +21099,7 @@ Johan Larsson|D|160ecs
 Johan Liébus|G|56cs
 Johan Manzambi|M|6a
 Johan Martial|D|43ecs
+Johan Micoud|M|80ea
 Johan Mjällby|D|85ecs
 Johan Mojica|D|86ecs
 Johan Mårtensson|M|19a
@@ -21326,6 +21395,7 @@ Jonas Elmer|D|62ecs
 Jonas Enkerud|F|97g
 Jonas Föhrenbach|D|100ecs
 Jonas Gemmer|M|6a
+Jonas Gonçalves|F|200xg
 Jonas Harder|M|7a
 Jonas Hector|D|100ecs
 Jonas Heymans|D|39ecs
@@ -21803,6 +21873,7 @@ Jorge Sáenz|D|79ecs
 Jorge Sánchez|D|87ecs
 Jorge Teixeira|D|81ecs
 Jorge Troiteiro|F|16g
+Jorge Valdano|F|110xg
 Jorge Valdivia|M|72a
 Jorge Valín|D|33ecs
 Jorge Vidigal|D|26ecs
@@ -22214,6 +22285,7 @@ José Manuel Rivera|F|31g
 José Manuel Rojas|D|56ecs
 José Manuel Rueda|M|5a
 José Manuel Yanguas|D|35ecs
+José Mari Bakero|M|100ea
 José Mari|F|116g
 José Marsà|D|31ecs
 José María Basanta|D|128ecs
@@ -22454,6 +22526,7 @@ Juan Agudelo|F|81g
 Juan Aguilera|M|9a
 Juan Agüero|F|14g
 Juan Antonio Osado|F|34g
+Juan Antonio Pizzi|F|150xg
 Juan Antonio Ros|D|71ecs
 Juan Antonio Zamora|D|50ecs
 Juan Arango|M|105a
@@ -22560,6 +22633,7 @@ Juan Pablo Carrizo|G|101cs
 Juan Pablo Francia|M|11a
 Juan Pablo Garat|D|69ecs
 Juan Pablo Rodríguez|M|33a
+Juan Pablo Sorín|D|80xcs
 Juan Pablo Vojvoda|D|10ecs
 Juan Pablo Ángel|F|225g
 Juan Paredes|M|27a
@@ -22655,6 +22729,7 @@ Julen Agirrezabala|G|40cs
 Julen Azkue|M|2a
 Julen Castañeda|D|146ecs
 Julen Etxabeguren|D|48ecs
+Julen Guerrero|M|50ea
 Julen Lobete|F|28g
 Julen López|D|19ecs
 Jules Diouf|D|26ecs
@@ -22800,6 +22875,7 @@ Julio Pineda|F|16g
 Julio Pleguezuelo|D|60ecs
 Julio Rico|D|68ecs
 Julio Rodríguez|D|56ecs
+Julio Salinas|F|150xg
 Julio Soler|D|10ecs
 Julio Tavarès|F|126g
 Julio de León|M|40a
@@ -22846,6 +22922,7 @@ Junichi Inamoto|M|10a
 Juninho Arcanjo|M|12a
 Juninho Bacuna|M|40a
 Juninho Paulista|M|53a
+Juninho Pernambucano|M|150ea
 Juninho Quixadá|F|63g
 Junior Adamu|F|95g
 Junior Agogo|F|87g
@@ -23064,6 +23141,7 @@ Jérôme Perez|D|27ecs
 Jérôme Phojo|D|42ecs
 Jérôme Polenz|D|21ecs
 Jérôme Prior|G|72cs
+Jérôme Rothen|M|60ea
 Jérôme Roussillon|D|63ecs
 Jérôme Schneider|D|65ecs
 Jérôme Scolan|G|24cs
@@ -23127,6 +23205,7 @@ Jürgen Heil|D|74ecs
 Jürgen Kampel|M|14a
 Jürgen Kauz|M|0a
 Jürgen Klinsmann|F|300xg
+Jürgen Kohler|D|200xcs
 Jürgen Lemmerer|F|23g
 Jürgen Locadia|F|131g
 Jürgen Macho|G|90cs
@@ -23238,6 +23317,7 @@ Kaj Stefansen|G|0cs
 Kaj de Rooij|F|26g
 Kaja Rogulj|D|63ecs
 Kajetan Szmyt|F|15g
+Kakha Kaladze|D|100xcs
 Kakhaber Aladashvili|D|34ecs
 Kakhaber Kaladze|D|113ecs
 Kakhaber Mzhavanadze|D|40ecs
@@ -24047,6 +24127,7 @@ Kiki Musampa|F|45g
 Kiko Bondoso|F|18g
 Kiko Casilla|G|123cs
 Kiko Femenía|D|114ecs
+Kiko Narváez|F|100xg
 Kiko Olivas|D|166ecs
 Kilian Bauernfeind|M|4a
 Kilian Falcón|G|2cs
@@ -24065,6 +24146,7 @@ Killian Phillips|M|7a
 Killian Sanson|M|16a
 Killian Sardella|D|43ecs
 Killien Jungen|F|9g
+Kily González|M|60ea
 Kilyan Jusseron-Veniere|M|0a
 Kim Aabech|F|138g
 Kim Bo-Kyung|M|69a
@@ -24076,6 +24158,7 @@ Kim Falkenberg|D|72ecs
 Kim Ji-soo|D|0ecs
 Kim Källström|M|0pa
 Kim Madsen|D|25ecs
+Kim Min-jae|D|100xcs
 Kim Odelius|D|19ecs
 Kim Ojo|F|86g
 Kim Olsen|F|56g
@@ -24134,6 +24217,7 @@ Kjell Scherpen|G|47cs
 Kjell Wätjen|M|25a
 Kjetil Haug|G|23cs
 Kjetil Pedersen|D|7ecs
+Klaas-Jan Huntelaar|F|350xg
 Klaidi Lolos|F|38g
 Klas Ingesson|M|0pa
 Klaus Dietrich|D|21ecs
@@ -24186,6 +24270,7 @@ Koji Miyoshi|M|30a
 Koji Nakata|M|7a
 Kojo Peprah Oppong|D|15ecs
 Koke Iglesias|D|18ecs
+Koke Resurrección|M|120ea
 Koke Sáiz|F|2g
 Koke Vegas|G|55cs
 Koki Anzai|D|95ecs
@@ -24319,6 +24404,7 @@ Kosta Nedeljkovic|D|4ecs
 Kostadin Gadzhalov|D|6ecs
 Kostas Konstantinidis|M|0pa
 Kostas Lamprou|G|71cs
+Kostas Manolas|D|150xcs
 Kostas Mitroglou|F|0pg
 Kostas Pileas|D|30ecs
 Kostas Tsimikas|D|16dcs
@@ -24337,6 +24423,7 @@ Kouadio-Yves Dabila|D|45ecs
 Kouya Mabea|D|18ecs
 Kozo Yuki|D|17ecs
 Krasimir Chomakov|M|0a
+Krassimir Balakov|M|100ea
 Kreshnik Hajrizi|D|39ecs
 Kreshnik Krasniqi|M|4a
 Kresimir Kelez|F|2g
@@ -24772,6 +24859,7 @@ Lars Olden Larsen|F|40g
 Lars Pleidrup|D|60ecs
 Lars Ranger|D|37ecs
 Lars Remmem|M|3a
+Lars Ricken|M|50ea
 Lars Ritzka|D|75ecs
 Lars Saetra|D|87ecs
 Lars Schenk|D|17ecs
@@ -25220,6 +25308,7 @@ Leonard Owusu|M|5a
 Leonard Pllana|F|69g
 Leonard Vuk|F|6g
 Leonard van Utrecht|F|10g
+Leonardo Araújo|M|80ea
 Leonardo Arrigoni|D|15ecs
 Leonardo Balerdi|D|44ecs
 Leonardo Benedetti|M|10a
@@ -26053,6 +26142,7 @@ Luca Stephenson|M|14a
 Luca Strizzolo|F|82g
 Luca Tabbiani|M|4a
 Luca Tomasig|G|46cs
+Luca Toni|F|300xg
 Luca Tremolada|M|73a
 Luca Trombini|G|69cs
 Luca Unbehaun|G|57cs
@@ -26289,6 +26379,7 @@ Ludovic Buysens|D|73ecs
 Ludovic Delporte|F|13g
 Ludovic Gamboa|M|32a
 Ludovic Genest|M|28a
+Ludovic Giuly|F|100xg
 Ludovic Jeannel|D|84ecs
 Ludovic Leroy|D|24ecs
 Ludovic Liron|D|44ecs
@@ -26319,6 +26410,7 @@ Ludwin Van Nieuwenhuyze|M|5a
 Ludéric Etonde|F|29g
 Luey Giles|D|1ecs
 Lugo Martínez|M|8a
+Luigi Apolloni|D|100xcs
 Luigi Aquino|D|31ecs
 Luigi Canotto|F|74g
 Luigi Carillo|D|62ecs
@@ -26357,8 +26449,10 @@ Luigi Vitale|D|90ecs
 Luis Abram|D|30ecs
 Luis Acosta|M|2a
 Luis Advíncula|D|110ecs
+Luis Alberto Romero|M|80ea
 Luis Alfageme|F|76g
 Luis Antonio Valencia|DM|46pa
+Luis Aragonés|F|170xg
 Luis Arconada|G|137xcs
 Luis Asué|F|26g
 Luis Binks|D|45ecs
@@ -27272,6 +27366,7 @@ Mamadou Kané|M|5a
 Mamadou Koné|F|57g
 Mamadou Loum|M|1a
 Mamadou Mbacke|D|25ecs
+Mamadou Niang|F|150xg
 Mamadou Oularé|F|0pg
 Mamadou Sakho|D|103ecs
 Mamadou Samassa|G|136cs
@@ -27981,6 +28076,7 @@ Marco Schuster|M|21a
 Marco Schönbächler|M|59a
 Marco Sgrò|M|7a
 Marco Silvestri|G|93cs
+Marco Simone|F|120xg
 Marco Soares|M|9a
 Marco Somma|M|7a
 Marco Soprano|D|71ecs
@@ -28560,6 +28656,7 @@ Mark Yardley|F|8g
 Mark Yeates|F|61g
 Mark de Loor|M|7a
 Mark de Vries|F|110g
+Mark van Bommel|M|60ea
 Mark van den Boogaart|M|0a
 Mark van der Maarel|D|95ecs
 Mark-Jan Fledderus|D|51ecs
@@ -29029,6 +29126,7 @@ Martín Solar|M|5a
 Martín Tejón|M|3a
 Martín Tonso|F|38g
 Martín Vellisca|M|7a
+Martín Vázquez|M|60ea
 Martín Zubimendi|M|10a
 Maruis Tresor Doh|M|2a
 Marvelous Nakamba|M|5a
@@ -29799,6 +29897,7 @@ Matthias Nartey|M|4a
 Matthias Ostrzolek|M|26a
 Matthias Phaeton|F|43g
 Matthias Praest|M|21a
+Matthias Sammer|D|150xcs
 Matthias Scherz|F|92g
 Matthias Seidl|M|34a
 Matthias Solerio|D|65ecs
@@ -30091,6 +30190,7 @@ Mauro Rodrigues|F|25g
 Mauro Rosales|M|100a
 Mauro Savastano|D|27ecs
 Mauro Silva|M|1a
+Mauro Tassotti|D|200xcs
 Mauro Verzeletti|D|3ecs
 Mauro Vigorito|G|79cs
 Mauro Zaccagnini|M|0a
@@ -30427,6 +30527,7 @@ Mehmet İncebacak|M|10a
 Mehmet Şen|F|93g
 Mehmet Şimşek|M|10a
 Mehmetcan Yıldırım|F|3g
+Meho Kodro|F|100xg
 Mehrdad Mohammadi|F|73g
 Meik Karwot|M|21a
 Meiko Sponsel|D|41ecs
@@ -30931,6 +31032,7 @@ Michel Neves|F|25g
 Michel Ngonge|F|5pg
 Michel Niemeyer|D|43ecs
 Michel Platini|M|312xg
+Michel Preud'homme|G|250xcs
 Michel Ternest|F|1g
 Michel Vercruysse|G|80cs
 Michel Vlap|M|38a
@@ -31173,6 +31275,7 @@ Miguel Ángel Guerrero|F|96g
 Miguel Ángel Martínez|G|31cs
 Miguel Ángel Morro|G|15cs
 Miguel Ángel Moyá|D|6ecs
+Miguel Ángel Nadal|D|150xcs
 Miguel Ángel Nieto|F|29g
 Miguel Ángel Riau|D|35ecs
 Miguel Ángel Sainz-Maza|M|34a
@@ -31914,6 +32017,7 @@ Mor Nguer|F|1g
 Morad El Haddouti|F|22g
 Moreno Costanzo|M|58a
 Moreno Rutten|D|74ecs
+Moreno Torricelli|D|100xcs
 Moreno Zivkovic|D|19ecs
 Moreto Cassamá|M|11a
 Morgan Amalfitano|M|46a
@@ -32075,6 +32179,7 @@ Moussa Sissoko|M|54a
 Moussa Souare|F|35g
 Moussa Soumano|F|15g
 Moussa Soumaré|D|15ecs
+Moussa Sow|F|100xg
 Moussa Sylla|F|73g
 Moussa Traoré|F|46g
 Moustafa Zeidan|M|36a
@@ -32837,6 +32942,7 @@ Nesta Elphege|F|24g
 Nesta Guinness-Walker|D|36ecs
 Nesta Zahui|F|2g
 Nestor Djengoue|D|52ecs
+Nestor Sensini|D|150xcs
 Nestoras Mytidis|F|63g
 Nestory Irankunda|F|24g
 Neto Borges|D|42ecs
@@ -32849,6 +32955,7 @@ Neville Southall|G|224ecs
 Newton Ben Katanha|F|81g
 Ney Santos|M|7a
 Neyder Lozano|D|24ecs
+Neymar Júnior|F|400xg
 Nezir Özer|F|41g
 Nfansu Njie|F|8g
 Ngissah Bismark|F|34g
@@ -34159,6 +34266,7 @@ Oliver Baumann|G|144cs
 Oliver Beer|D|30ecs
 Oliver Benítez|D|32ecs
 Oliver Berg|M|54a
+Oliver Bierhoff|F|200xg
 Oliver Bozanic|M|15a
 Oliver Bundgaard|D|29ecs
 Oliver Bunzenthal|M|5a
@@ -34197,6 +34305,7 @@ Oliver Mattle|F|59g
 Oliver McBurnie|F|0pg
 Oliver Minatel|F|20g
 Oliver Muldoon|M|5a
+Oliver Neuville|F|130xg
 Oliver Norburn|M|29a
 Oliver Norwood|M|77a
 Oliver Olsen|D|47ecs
@@ -35395,6 +35504,7 @@ Paul McKenna|M|27a
 Paul McLaren|M|20a
 Paul McMullan|M|94a
 Paul McShane|D|93ecs
+Paul McStay|M|80ea
 Paul McVeigh|F|2pg
 Paul Meliande|F|3g
 Paul Mensah|M|26a
@@ -35641,6 +35751,7 @@ Paya Pichkah|M|5a
 Payam Niazmand|G|101cs
 Peda Misimovic|D|5ecs
 Peder Klausen|G|12cs
+Pedri González|M|40ea
 Pedro Aguado|M|0a
 Pedro Albino|D|19ecs
 Pedro Alcalá|D|127ecs
@@ -35722,6 +35833,7 @@ Pedro Oliveira|F|16g
 Pedro Orfila|D|122ecs
 Pedro Ortiz|M|6a
 Pedro Pacheco|M|10a
+Pedro Pauleta|F|200xg
 Pedro Paulo|G|30cs
 Pedro Paz|F|0g
 Pedro Pelágio|M|6a
@@ -35768,6 +35880,7 @@ Pelly-Ruddock Mpanzu|M|39a
 Peniel Mlapa|F|134g
 Pep Biel|M|55a
 Pep Chavarría|D|62ecs
+Pep Guardiola|M|50ea
 Pepe Aicart|M|1a
 Pepe Alcaide|D|49ecs
 Pepe Castaño|D|53ecs
@@ -36133,6 +36246,7 @@ Philippe Sandler|D|41ecs
 Philippe Senderos|D|91ecs
 Philippe Souchard|D|34ecs
 Phillip Cancar|D|10ecs
+Phillip Cocu|M|80ea
 Phillip Menzel|G|103cs
 Phillip Tietz|F|106g
 Phillipp Mwene|D|82ecs
@@ -36487,6 +36601,7 @@ Quirin Moll|M|22a
 Quévin Castro|M|2a
 Qëndrim Zyba|M|15a
 Rab Douglas|G|191cs
+Rabah Madjer|F|100xg
 Rabbi Matondo|F|41g
 Rabby Nzingoula|M|1a
 Rachid Aliaoui|M|0a
@@ -36576,6 +36691,7 @@ Rafa Soares|D|92ecs
 Rafa Tresaco|F|14g
 Rafa Vieira|D|48ecs
 Rafael Acosta|M|11a
+Rafael Alkorta|D|150xcs
 Rafael Assis|M|2a
 Rafael Barbosa|M|30a
 Rafael Bastos|M|35a
@@ -36609,6 +36725,7 @@ Rafael Marques|F|123g
 Rafael Martins|F|106g
 Rafael Miranda|M|16a
 Rafael Moura|F|166g
+Rafael Márquez|D|150xcs
 Rafael Nel|F|19g
 Rafael Olarra|D|45ecs
 Rafael Oliveira|M|0a
@@ -36854,6 +36971,7 @@ Raphaël Lipinski|D|24ecs
 Raphaël Nuzzolo|F|170g
 Raphaël Romey|D|26ecs
 Raphaël Varane|D|155ecs
+Raphinha Belloli|F|100xg
 Rareș Burnete|F|37g
 Rareș Ilie|M|20a
 Rarmani Edmonds-Green|D|42ecs
@@ -36993,7 +37111,7 @@ Raúl García|M|70a
 Raúl Garrido|M|1a
 Raúl Gañán|D|57ecs
 Raúl Goni|D|27ecs
-Raúl González|F|47g
+Raúl González|F|323xg
 Raúl Gordillo|M|3a
 Raúl Gudiño|G|50cs
 Raúl Guti|M|10a
@@ -37322,6 +37440,7 @@ Riccardo Colombo|F|6g
 Riccardo Daga|G|33cs
 Riccardo Doratiotto|M|5a
 Riccardo Durandi|G|19cs
+Riccardo Ferri|D|150xcs
 Riccardo Fiamozzi|D|54ecs
 Riccardo Fini|D|19ecs
 Riccardo Fogliata|M|4a
@@ -37753,6 +37872,7 @@ Roberto Alarcón|F|26g
 Roberto Alberto|F|1g
 Roberto Alves|M|37a
 Roberto Arroyo|F|16g
+Roberto Ayala|D|150xcs
 Roberto Bacci|D|25ecs
 Roberto Baggio|M|2a
 Roberto Baldassari|M|2a
@@ -37787,6 +37907,7 @@ Roberto De Zerbi|M|17a
 Roberto Di Maio|D|158ecs
 Roberto Di Matteo|M|15a
 Roberto Dias|D|51ecs
+Roberto Donadoni|M|60ea
 Roberto Fernández|G|139cs
 Roberto Firmino|F|190g
 Roberto Floriano|F|106g
@@ -37942,6 +38063,7 @@ Rodolphe Roche|G|82cs
 Rodri Alonso|M|2a
 Rodri Andrade|M|1a
 Rodri Gimeno|M|0a
+Rodri Hernández|M|50ea
 Rodri Ríos|F|129g
 Rodri Suárez|D|25ecs
 Rodri Sánchez|F|18g
@@ -38015,6 +38137,7 @@ Rodrigo Vaz|M|0a
 Rodrigo Vilca|M|10a
 Rodrigo Zalazar|M|43a
 Rodrigue Dikaba|M|11a
+Rodrygo Goes|F|80xg
 Rody de Boer|G|59cs
 Rodéric Filippi|D|32ecs
 Roel Brouwers|D|61ecs
@@ -38042,6 +38165,7 @@ Roger Joseph|D|17dcs
 Roger Marcè|D|22ecs
 Roger Martínez|F|92g
 Roger Martí|F|132g
+Roger Milla|F|200xg
 Roger Nilsen|D|7dcs
 Roger Palmer|F|0pg
 Roger Riera|D|94ecs
@@ -38283,6 +38407,7 @@ Ronald Takács|F|7g
 Ronald Vargas|M|62a
 Ronald Zubar|D|92ecs
 Ronald de Boer|F|128g
+Ronaldinho Gaúcho|F|200xg
 Ronaldo Camará|M|7a
 Ronaldo Damus|F|85g
 Ronaldo Dantas Fernandes|M|3a
@@ -38290,6 +38415,7 @@ Ronaldo Deaconu|M|44a
 Ronaldo Henrique|M|7a
 Ronaldo Lumungo|F|5g
 Ronaldo Mendes|M|40a
+Ronaldo Nazário|F|350xg
 Ronaldo Tavares|F|48g
 Ronaldo Vanin|D|88ecs
 Ronaldo Vieira|M|10a
@@ -38451,6 +38577,7 @@ Rubén Alcaraz|M|11a
 Rubén Alves|D|98ecs
 Rubén Anuarbe|D|84ecs
 Rubén Arroyo|F|50g
+Rubén Baraja|M|50ea
 Rubén Bentancourt|F|76g
 Rubén Blanco|G|52cs
 Rubén Botta|M|60a
@@ -38996,6 +39123,7 @@ Salvador Sánchez|D|37ecs
 Salvatore Aloi|M|23a
 Salvatore Aronica|D|101ecs
 Salvatore Aurelio|F|30g
+Salvatore Bagni|M|40ea
 Salvatore Bocchetti|D|76ecs
 Salvatore Boccia|D|58ecs
 Salvatore Burrai|M|95a
@@ -39435,6 +39563,7 @@ Santiago Carpintero|M|1a
 Santiago Castañeda|M|4a
 Santiago Castro|F|21g
 Santiago Cazorla|M|0pa
+Santiago Cañizares|G|200xcs
 Santiago Colombatto|M|35a
 Santiago Cáseres|M|5a
 Santiago Eneme|M|7a
@@ -39709,6 +39838,7 @@ Sebastian Enderle|D|38ecs
 Sebastian Ernst|M|39a
 Sebastian Esposito|D|3ecs
 Sebastian Freis|F|84g
+Sebastian Frey|G|200xcs
 Sebastian Gembicky|F|8g
 Sebastian Giovinco|F|166g
 Sebastian Gorzad|M|5a
@@ -39804,6 +39934,7 @@ Sebastiano Desplanches|G|23cs
 Sebastiano Esposito|F|78g
 Sebastiano Longo|F|56g
 Sebastiano Luperto|D|65ecs
+Sebastiano Rossi|G|200xcs
 Sebastiano Siviglia|D|96ecs
 Sebastien Chabaud|M|6a
 Sebastien De Maio|D|114ecs
@@ -39997,6 +40128,7 @@ Serge-Junior Ngouali|M|15a
 Serge-Philippe Raux-Yao|D|40ecs
 Sergei Kornilenko|F|143g
 Sergei Pareiko|G|148cs
+Sergej Milinković-Savić|M|80ea
 Sergej Neubauer|M|3a
 Sergej Schmik|D|52ecs
 Sergen Piçinciol|D|39ecs
@@ -40048,6 +40180,7 @@ Sergey Volkov|D|48ecs
 Sergey Yaskovich|D|72ecs
 Sergey Zuykov|D|61ecs
 Sergi Altimira|M|2a
+Sergi Barjuán|D|150xcs
 Sergi Canós|F|50g
 Sergi Cardona|D|57ecs
 Sergi Darder|M|47a
@@ -40762,6 +40895,7 @@ Simun Hrgovic|D|30ecs
 Simun Mikolcic|M|5a
 Simão Júnior|D|10ecs
 Simão Rocha|D|25ecs
+Simão Sabrosa|F|150xg
 Simão Silva|M|6a
 Simón Moreno|F|27g
 Simón Ramírez|D|25ecs
@@ -40911,6 +41045,7 @@ Soner Şahin|G|76cs
 Sonhy Sefil|D|30ecs
 Sonni Nattestad|D|17ecs
 Sonny Aljofree|D|16ecs
+Sonny Anderson|F|250xg
 Sonny Bradley|D|148ecs
 Sonny Carey|M|2a
 Sonny Cox|F|17g
@@ -41105,6 +41240,7 @@ Stefan Buck|D|92ecs
 Stefan Campagnolo|G|3cs
 Stefan Drljaca|G|54cs
 Stefan Dzodic|M|0a
+Stefan Effenberg|M|100ea
 Stefan Ertl|F|85g
 Stefan Feiertag|F|84g
 Stefan Gartenmann|D|93ecs
@@ -41122,6 +41258,7 @@ Stefan Klos|G|260cs
 Stefan Knezevic|D|51ecs
 Stefan Kohler|M|0a
 Stefan Kovac|M|17a
+Stefan Kuntz|F|200xg
 Stefan Kutschke|F|156g
 Stefan Kühne|M|18a
 Stefan Lainer|D|144ecs
@@ -41199,6 +41336,7 @@ Stefano Eranio|M|9pa
 Stefano Fanucci|D|47ecs
 Stefano Fattori|D|89ecs
 Stefano Ferrario|D|50ecs
+Stefano Fiore|M|50ea
 Stefano Fortunato|G|19cs
 Stefano Garzon|M|4a
 Stefano Ghirardello|F|112g
@@ -41673,6 +41811,7 @@ Stéphane Biakolo|F|28g
 Stéphane Borbiconi|D|74ecs
 Stéphane Capiaux|M|0a
 Stéphane Cassard|G|160cs
+Stéphane Chapuisat|F|200xg
 Stéphane Coqu|G|40cs
 Stéphane Cueni|M|5a
 Stéphane Dalmat|M|37a
@@ -42297,6 +42436,7 @@ Theo Archibald|M|28a
 Theo Bair|F|25g
 Theo Corbeanu|F|28g
 Theo Grüner|M|7a
+Theo Hernández|D|100xcs
 Theo Janssen|M|73a
 Theo Krantz|G|0cs
 Theo Martens|F|26g
@@ -42505,6 +42645,7 @@ Thomas Guldborg|D|35ecs
 Thomas Gundelund|D|33ecs
 Thomas Hagelskjær|G|28cs
 Thomas Hansen|D|29ecs
+Thomas Helmer|D|150xcs
 Thomas Helveg|D|85ecs
 Thomas Hengen|D|28ecs
 Thomas Henry|F|87g
@@ -42514,6 +42655,7 @@ Thomas Hitzlsperger|M|42a
 Thomas Horsten|D|48ecs
 Thomas Hovine|M|3a
 Thomas Häberli|F|78g
+Thomas Hässler|M|120ea
 Thomas Höller|M|18a
 Thomas Hübener|D|102ecs
 Thomas Isherwood|D|62ecs
@@ -42785,6 +42927,7 @@ Tim Albutat|M|37a
 Tim Bakens|D|51ecs
 Tim Björkström|D|78ecs
 Tim Blättler|F|11g
+Tim Borowski|M|50ea
 Tim Boss|G|63cs
 Tim Breacker|D|34dcs
 Tim Breithaupt|M|9a
@@ -43221,6 +43364,7 @@ Toma Bašić|M|21a
 Tomas Abraham|M|21a
 Tomas Belic|G|66cs
 Tomas Bobcek|F|40g
+Tomas Brolin|F|100xg
 Tomas Cap|D|4ecs
 Tomas Cerny|G|114cs
 Tomas Chory|F|121g
@@ -43535,6 +43679,7 @@ Toni Martínez|F|86g
 Toni Micevski|M|8a
 Toni Moral|F|38g
 Toni Moya|M|19a
+Toni Schumacher|G|250xcs
 Toni Segura|M|4a
 Toni Seoane|M|0a
 Toni Silic|G|27cs
@@ -43748,6 +43893,7 @@ Twan Roex|G|1cs
 Twan van Schijndel|F|0g
 Txema Añibarro|D|91ecs
 Txiki Acaz|D|20ecs
+Txiki Begiristain|F|100xg
 Txiki Lombraña|M|0a
 Ty Gooden|FM|1pa
 Tygo Grotenhuis|M|0a
@@ -43857,6 +44003,8 @@ Uillian Correia|M|6a
 Ulaş Güler|G|30cs
 Ulaş Yılmaz|M|3a
 Ulaş Zengin|D|17ecs
+Ulf Kirsten|F|250xg
+Uli Hoeneß|F|100xg
 Uliano Courville|M|0a
 Ulises Dávila|M|33a
 Ulises de la Cruz|D|39ecs
@@ -43866,6 +44014,7 @@ Ulrich Bapoh|M|31a
 Ulrich Chavas|M|0a
 Ulrich Le Pen|M|15a
 Ulrich Nnomo|F|34g
+Ulrich Ramé|G|250xcs
 Ulrich Taffertshofer|M|18a
 Ulrich Vinzents|D|75ecs
 Ulrich Winkler|D|42ecs
@@ -44144,6 +44293,7 @@ Valton Behrami|D|9ecs
 Valy Konaté|D|0ecs
 Valère Germain|F|136g
 Valère Pollet|M|7a
+Valérien Ismaël|D|100xcs
 Valéry Mézague|M|3a
 Vamara Sanogo|F|29g
 Vance Warner|DF|1dcs
@@ -44288,6 +44438,7 @@ Vicente Monje|M|18a
 Vicente Pascual|F|4g
 Vicente Pérez|F|28g
 Vicente Reyes|G|20cs
+Vicente Rodríguez|M|60ea
 Vicente Romero|M|0a
 Vicente Sánchez|F|138g
 Vicente Uriz|M|1a
@@ -44928,6 +45079,7 @@ Víctor Vázquez|M|78a
 Víctor Zapata|M|44a
 Vítor Alves|D|61ecs
 Vítor Bastos|D|31ecs
+Vítor Baía|G|300xcs
 Vítor Bruno|D|98ecs
 Vítor Costa|D|64ecs
 Vítor Fróis|D|30ecs
@@ -45046,6 +45198,7 @@ Wesley Ngakoutou|F|2g
 Wesley Ngo Baheng|F|0g
 Wesley Pomba|F|7g
 Wesley Saïd|F|64g
+Wesley Sneijder|M|150ea
 Wesley Spieringhs|M|5a
 Wesley Tanque|F|66g
 Wesley Vanbelle|D|84ecs
@@ -45256,6 +45409,7 @@ Wilson Sanches Leal|M|0a
 Wilson Santos|M|3a
 Wim De Decker|M|10a
 Wim Jonk|M|13pa
+Wim Kieft|F|200xg
 Wim Mennes|M|23a
 Wim van Hanegem|M|120xg
 Wimilio Vink|M|58a
@@ -45343,6 +45497,7 @@ Xavi Carmona|D|21ecs
 Xavi Ginard|G|64cs
 Xavi Gracia|M|0a
 Xavi Grande|D|10ecs
+Xavi Hernández|M|90ea
 Xavi Jiménez|M|1a
 Xavi Moreno|F|9g
 Xavi Moré|F|35g
@@ -45766,6 +45921,7 @@ Yoann Cissé|M|8a
 Yoann Court|F|54g
 Yoann Etienne|D|22ecs
 Yoann Folly|M|2a
+Yoann Gourcuff|M|60ea
 Yoann Poulard|D|92ecs
 Yoann Salmier|D|86ecs
 Yoann Touzghar|F|107g
@@ -46354,6 +46510,7 @@ Zurab Khizanishvili|D|105ecs
 Zurab Tsiklauri|F|82g
 Zurab Tsiskaridze|D|30ecs
 Zuriko Davitashvili|F|41g
+Zvjezdan Misimović|M|100ea
 Zvonimir Boban|M|70xg
 Zvonimir Deranja|F|35g
 Zvonimir Josic|D|0ecs
