@@ -30,7 +30,7 @@ function connStatus(up,msg){
 function send(topic,obj){return NET?NET.publish(topic,obj):false}
 function onState(g){
   if(!g||!Array.isArray(g.players))return;
-  if(g.rev>S.rev||(g.rev===S.rev&&g.ts>S.ts)){S=g;render()}
+  if(g.rev>S.rev||(g.rev===S.rev&&g.ts>S.ts)){S=g;settleTurn(S);render()}
 }
 function onSeat(id,v){
   if(!v){if(seats[id]){delete seats[id];render()}return}
@@ -63,12 +63,34 @@ function commit(mutate){
 function flash(t,cls){const el=S.phase==="lobby"?$("lobbyMsg"):$("msg");el.textContent=t||"";el.className="msg "+(cls||"")}
 
 /* ---------- rules ---------- */
-// "Everyone answers": who goes first moves round one place each letter
-const nextLetterStart=g=>{g.k=0;g.start=((g.start||0)+1)%g.players.length;g.pi=g.start};
+/* "Everyone answers": whose go it is is worked out from the turns actually played, so it can't
+   drift out of step (even if a phone is on an older version). The first player is random, and who
+   goes first moves round one place on each new letter. Any letter someone missed is gone back to. */
+function letterDead(g,li){
+  if(isPairs(g))return false;
+  const L=LETTERS[li];
+  return (g.game==="keepers"&&NO_KEEPER.includes(L))||(g.dropped||[]).includes(L)||(isCtry(g)&&g.countries&&!g.countries[li])||(isClubs(g)&&g.clubs&&!g.clubs[li]);
+}
+function letterDone(g,li){
+  if(letterDead(g,li))return true;
+  const ts=g.turns.filter(t=>t.li===li);
+  if(ts.some(t=>t.skip))return true;
+  return new Set(ts.map(t=>t.pi)).size>=g.players.length;
+}
+function settleTurn(g){
+  if(g.mode!=="all"||g.phase==="lobby"||!g.players.length)return;
+  const n=g.players.length,R=roundsOf(g);
+  let li=0;while(li<R&&letterDone(g,li)){if(letterDead(g,li)&&!g.skipped.includes(LETTERS[li]))g.skipped.push(LETTERS[li]);li++}
+  if(li>=R){g.phase="over";g.li=R;return}
+  g.phase="playing";g.li=li;
+  const played=new Set(g.turns.filter(t=>t.li<li).map(t=>t.li)).size;
+  const start=((g.first||0)+played)%n;
+  const done=new Set(g.turns.filter(t=>t.li===li).map(t=>t.pi));
+  for(let k=0;k<n;k++){const i=(start+k)%n;if(!done.has(i)){g.pi=i;return}}
+}
+const turnNo=g=>new Set(g.turns.filter(t=>t.li===g.li).map(t=>t.pi)).size+1;
 function advance(g){
-  if(g.mode==="all"){g.k=(g.k==null?g.pi:g.k)+1;
-    if(g.k>=g.players.length){freeIfAllPassed(g,g.li);g.li++;nextLetterStart(g)}
-    else g.pi=((g.start||0)+g.k)%g.players.length}
+  if(g.mode==="all"){if(letterDone(g,g.li))freeIfAllPassed(g,g.li);settleTurn(g);return}
   else{g.li++;g.pi=(g.pi+1)%g.players.length}
   skipDead(g);
   if(g.li>=roundsOf(g))g.phase="over";
@@ -289,7 +311,7 @@ function renderGame(){
   const inGame=S.players.some(p=>p.dev===ME);
   if(over){$("onball").textContent="Full time";$("onball").className="label";$("who").textContent="Match over";$("hint").textContent="Start a new game to play again."}
   else{const mine=myTurn();$("onball").textContent=mine?"Your turn":"On the ball";$("onball").className="label"+(mine?" yourturn":"");
-    $("who").textContent=cur?cur.name:"";$("hint").textContent=(PR?"First name "+pr[0]+", surname "+pr[1]+" · round "+(S.li+1)+" of "+roundsOf(S):(curClub()?"A player who played for "+curClub()+" whose surname begins with ":curCtry()?"A player from "+curCtry()+" whose surname begins with ":curPos()?"A "+POSN[curPos()].toLowerCase()+" whose surname begins with ":"Surname beginning with ")+L)+(S.mode==="all"&&S.players.length>1?" · turn "+((S.k==null?S.pi:S.k)+1)+" of "+S.players.length:"")}
+    $("who").textContent=cur?cur.name:"";$("hint").textContent=(PR?"First name "+pr[0]+", surname "+pr[1]+" · round "+(S.li+1)+" of "+roundsOf(S):(curClub()?"A player who played for "+curClub()+" whose surname begins with ":curCtry()?"A player from "+curCtry()+" whose surname begins with ":curPos()?"A "+POSN[curPos()].toLowerCase()+" whose surname begins with ":"Surname beginning with ")+L)+(S.mode==="all"&&S.players.length>1?" · turn "+turnNo(S)+" of "+S.players.length:"")}
   $("skipL").hidden=PR&&S.mode==="relay";
   $("pass").textContent="Pass ("+signed(passPts(S))+")";
   $("skipL").textContent="Skip letter ("+signed(passPts(S))+")";
@@ -373,7 +395,7 @@ $("start").onclick=async()=>{
   }
   commit(g=>{
     g.phase="playing";g.game=pickedGame();g.pairs=pairs;g.countries=countries;g.clubs=clubs;g.positions=randPositions();g.mode=$("modeRelay").checked?"relay":"all";g.li=0;g.turns=[];g.skipped=[];g.used=[];
-    g.start=Math.floor(Math.random()*list.length);g.k=0;g.pi=g.start; // random first player
+    g.first=Math.floor(Math.random()*list.length);g.pi=g.first; // random first player
     g.players=list.map(p=>({name:p.name,dev:p.guest?null:p.id,guest:!!p.guest,score:0,count:0}));
     g.dropped=g.mode==="relay"?relayDrops(g.game,list.length):[];skipDead(g);
   });
@@ -459,8 +481,8 @@ $("submit").onclick=submit;
 $("pass").onclick=()=>{const li=S.li,pi=S.pi;commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;const pts=passPts(g);g.turns.push({letter:labelAt(g,li),pos:!isPairs(g)&&!isCtry(g)&&!isClubs(g)&&g.positions?g.positions[li]:"",ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,pass:true,goals:0,pts,li});g.players[pi].score+=pts;advance(g)})};
 $("skipL").onclick=()=>{const li=S.li,pi=S.pi,L=LETTERS[li];commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;
   if(isPairs(g)&&g.mode==="relay")return "Use Pass in Two letters relay.";
-  const LB=labelAt(g,li),pts=passPts(g);g.turns.push({letter:LB,ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,skip:true,pass:true,goals:0,pts,li,prevPi:pi});g.players[pi].score+=pts;g.skipped.push(LB);g.li++;if(g.mode==="all")nextLetterStart(g);skipDead(g);if(g.li>=roundsOf(g))g.phase="over"})};
-const toLobby=()=>commit(g=>{g.phase="lobby";g.li=0;g.pi=0;g.start=0;g.k=0;g.turns=[];g.skipped=[];g.used=[];g.players=[]});
+  const LB=labelAt(g,li),pts=passPts(g);g.turns.push({letter:LB,ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,skip:true,pass:true,goals:0,pts,li,prevPi:pi});g.players[pi].score+=pts;g.skipped.push(LB);if(g.mode==="all"){settleTurn(g);return}g.li++;skipDead(g);if(g.li>=roundsOf(g))g.phase="over"})};
+const toLobby=()=>commit(g=>{g.phase="lobby";g.li=0;g.pi=0;g.turns=[];g.skipped=[];g.used=[];g.players=[]});
 $("restart").onclick=()=>$("confirmRow").hidden=false;
 $("noRestart").onclick=()=>$("confirmRow").hidden=true;
 $("yesRestart").onclick=()=>{$("confirmRow").hidden=true;toLobby()};
