@@ -67,7 +67,7 @@
       if (handlers && handlers.onStatus) handlers.onStatus(self.connected);
     }
     self.join = function (room, h) {
-      handlers = h; base = "alphabetgoals/" + room + "/";
+      handlers = h; base = "alphabetgoals/v2/" + room + "/"; // v2: new turn rules; older phones can't join and mix them up
       if (!window.mqtt) { if (h.onStatus) h.onStatus(false, "Couldn't load. Check your internet and try again."); return Promise.resolve(); }
       const id = "ag_" + Math.random().toString(36).slice(2, 10);
       clients = BROKERS.map(url => {

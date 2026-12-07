@@ -18,6 +18,10 @@ let ME=ls.get("ag-device");if(!ME){ME="d"+newRoomId();ls.set("ag-device",ME)}
 const savedName=ls.get("ag-name")||"";
 $("myName").value=savedName;$("homeName").value=savedName;
 
+/* Game-state version. A phone running older rules must not move the game on: if it sees a newer
+   version it stops and asks to be reopened/updated instead of mixing two sets of rules. */
+const PV=2;
+let OUTDATED=false;
 const blank=()=>({phase:"lobby",mode:"all",game:"high",players:[],li:0,pi:0,turns:[],skipped:[],used:[],rev:0,ts:0});
 let S=blank();
 const seats={}; // id -> {name,t,guest}
@@ -30,6 +34,7 @@ function connStatus(up,msg){
 function send(topic,obj){return NET?NET.publish(topic,obj):false}
 function onState(g){
   if(!g||!Array.isArray(g.players))return;
+  if((g.pv||1)>PV){if(!OUTDATED){OUTDATED=true;render()}return}
   if(g.rev>S.rev||(g.rev===S.rev&&g.ts>S.ts)){S=g;settleTurn(S);render()}
 }
 function onSeat(id,v){
@@ -53,10 +58,11 @@ function leaveRoom(quiet){
   if(!quiet){try{history.replaceState(null,"",location.pathname)}catch(e){}connStatus(false);render()}
 }
 function commit(mutate){
+  if(OUTDATED){flash("There's a newer version of the game. Close it and open it again to keep playing.","err");return false}
   const next=JSON.parse(JSON.stringify(S));
   const err=mutate(next);
   if(err){flash(err,"err");return false}
-  next.rev=(S.rev||0)+1;next.ts=Date.now();
+  next.rev=(S.rev||0)+1;next.ts=Date.now();next.pv=PV;
   if(!send("state",next)){flash("Not connected right now. Give it a moment and try again.","err");return false}
   const before=S;S=next;render();notifyNext(before,next);return true;
 }
@@ -83,10 +89,15 @@ function settleTurn(g){
   let li=0;while(li<R&&letterDone(g,li)){if(letterDead(g,li)&&!g.skipped.includes(LETTERS[li]))g.skipped.push(LETTERS[li]);li++}
   if(li>=R){g.phase="over";g.li=R;return}
   g.phase="playing";g.li=li;
-  const played=new Set(g.turns.filter(t=>t.li<li).map(t=>t.li)).size;
-  const start=((g.first||0)+played)%n;
   const done=new Set(g.turns.filter(t=>t.li===li).map(t=>t.pi));
-  for(let k=0;k<n;k++){const i=(start+k)%n;if(!done.has(i)){g.pi=i;return}}
+  for(const i of orderFor(g,li))if(!done.has(i)){g.pi=i;return}
+}
+// Order for a letter: the lobby order, starting one place further round on each letter played
+// (A: Chris, Sean, Payne · B: Sean, Payne, Chris · C: Payne, Chris, Sean …)
+function orderFor(g,li){
+  const n=g.players.length,played=new Set(g.turns.filter(t=>t.li<li).map(t=>t.li)).size;
+  const start=((g.first||0)+played)%n;
+  return [...Array(n).keys()].map(k=>(start+k)%n);
 }
 const turnNo=g=>new Set(g.turns.filter(t=>t.li===g.li).map(t=>t.pi)).size+1;
 function advance(g){
@@ -266,6 +277,7 @@ function render(){
   $("ntfyStep").hidden=false;
   renderAlerts();
   checkMyTurn();
+  $("updateBar").hidden=!OUTDATED;
 }
 function renderLobby(){
   const list=seatList(),box=$("seats");box.innerHTML="";
@@ -312,6 +324,9 @@ function renderGame(){
   if(over){$("onball").textContent="Full time";$("onball").className="label";$("who").textContent="Match over";$("hint").textContent="Start a new game to play again."}
   else{const mine=myTurn();$("onball").textContent=mine?"Your turn":"On the ball";$("onball").className="label"+(mine?" yourturn":"");
     $("who").textContent=cur?cur.name:"";$("hint").textContent=(PR?"First name "+pr[0]+", surname "+pr[1]+" · round "+(S.li+1)+" of "+roundsOf(S):(curClub()?"A player who played for "+curClub()+" whose surname begins with ":curCtry()?"A player from "+curCtry()+" whose surname begins with ":curPos()?"A "+POSN[curPos()].toLowerCase()+" whose surname begins with ":"Surname beginning with ")+L)+(S.mode==="all"&&S.players.length>1?" · turn "+turnNo(S)+" of "+S.players.length:"")}
+  const ob=$("order");ob.hidden=over||S.mode!=="all"||S.players.length<2;
+  if(!ob.hidden){const done=new Set(S.turns.filter(t=>t.li===S.li).map(t=>t.pi));
+    ob.innerHTML='<span class="label">Order for '+esc(L)+'</span> '+orderFor(S,S.li).map(i=>'<span class="'+(i===S.pi?"now":done.has(i)?"done":"")+'">'+esc(S.players[i].name)+'</span>').join('<span class="arr">→</span>')}
   $("skipL").hidden=PR&&S.mode==="relay";
   $("pass").textContent="Pass ("+signed(passPts(S))+")";
   $("skipL").textContent="Skip letter ("+signed(passPts(S))+")";
@@ -395,7 +410,7 @@ $("start").onclick=async()=>{
   }
   commit(g=>{
     g.phase="playing";g.game=pickedGame();g.pairs=pairs;g.countries=countries;g.clubs=clubs;g.positions=randPositions();g.mode=$("modeRelay").checked?"relay":"all";g.li=0;g.turns=[];g.skipped=[];g.used=[];
-    g.first=Math.floor(Math.random()*list.length);g.pi=g.first; // random first player
+    g.first=Math.floor(Math.random()*list.length);g.pi=g.first; // random first player, then round in lobby order
     g.players=list.map(p=>({name:p.name,dev:p.guest?null:p.id,guest:!!p.guest,score:0,count:0}));
     g.dropped=g.mode==="relay"?relayDrops(g.game,list.length):[];skipDead(g);
   });
@@ -691,6 +706,18 @@ if(NATIVE){
 }
 window.addEventListener("online",()=>connStatus(NET&&NET.connected));
 window.addEventListener("offline",()=>connStatus(false,PRACTICE?null:"You're offline. Moves will send when you're back."));
+
+/* Web version: when a newer version has gone live, reload so every phone plays by the same rules.
+   (Store apps carry their own copy; for them the version check in onState does the job.) */
+const BUILD=document.querySelector('meta[name="ag-build"]')?document.querySelector('meta[name="ag-build"]').content:"";
+function checkBuild(){
+  if(NATIVE||!BUILD||!navigator.onLine)return;
+  fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();
+    if(v&&v!==BUILD&&!(document.activeElement&&document.activeElement.tagName==="INPUT"&&document.activeElement.value))location.reload()}).catch(()=>{});
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkBuild()});
+setInterval(checkBuild,5*60*1000);
+setTimeout(checkBuild,3000);
 
 (function boot(){
   const g=new URLSearchParams(location.search).get("g");

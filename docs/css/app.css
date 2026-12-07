@@ -148,3 +148,7 @@ dialog#howto::backdrop{background:rgba(0,0,0,.6)}
 .msg:empty{min-height:0}
 html,body{min-height:100%}body{min-height:100dvh}
 .mode .edition{margin-top:6px}
+.order{font-size:.9rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 6px;align-items:baseline;margin-top:4px}
+.order .now{color:var(--gold);font-weight:700}
+.order .done{text-decoration:line-through;opacity:.7}
+.order .arr{opacity:.6}
