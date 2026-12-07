@@ -1,5 +1,5 @@
 // Alphabet Goals service worker: offline app shell + "your turn" notification taps.
-const CACHE = "ag-v1.1.6";
+const CACHE = "ag-v1.2.0";
 const SHELL = [
   "./", "index.html", "css/app.css", "js/config.js", "js/data.js", "js/net.js", "js/app.js",
   "vendor/mqtt.min.js", "vendor/firebase-app-compat.js", "vendor/firebase-auth-compat.js", "vendor/firebase-database-compat.js",
@@ -17,7 +17,7 @@ self.addEventListener("activate", e => {
 // Network first (so updates show straight away), falling back to the cache when offline.
 self.addEventListener("fetch", e => {
   const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
+  if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin || req.url.includes("version.txt")) return;
   e.respondWith(fetch(req).then(res => {
     if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return res;

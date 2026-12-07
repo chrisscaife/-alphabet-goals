@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="ag-build" content="1.2.0">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alphabet Goals</title>
 <meta name="description" content="The football alphabet game. Name a footballer for every letter, score their goals, and beat your mates.">
@@ -109,6 +110,7 @@
   <!-- GAME -->
   <section id="game" hidden>
     <div class="wrap">
+      <div id="updateBar" class="msg err" hidden>There's a newer version of Alphabet Goals. Close the game and open it again (or update the app) to keep playing.</div>
       <div id="strip" class="strip" aria-label="Progress"></div>
       <div class="panel">
         <div class="turn">
@@ -117,6 +119,7 @@
             <div class="label" id="onball">On the ball</div>
             <div id="who" class="who"></div>
             <div id="hint" class="hint"></div>
+            <div id="order" class="order" hidden></div>
             <div id="posPill" class="pos-pill" hidden></div>
           </div>
         </div>
