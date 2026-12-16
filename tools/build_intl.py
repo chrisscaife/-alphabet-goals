@@ -11,6 +11,7 @@ import collections, csv, re, unicodedata
 
 INTL = "docs/intl.txt"
 SNAP = "data/wikidata_intl.tsv"
+FLOOR = "data/intl_goal_counts.tsv"  # from tools/count_intl_goals.py
 TMIDS = "data/intl_transfermarkt_ids.tsv"  # existing lines -> Transfermarkt player IDs
 
 # Teams that are not senior men's national sides (B teams, regions, selections).
@@ -146,17 +147,20 @@ def main():
             goals = int(float(r["goals"])) if r["goals"] else None
         except ValueError:
             continue
-        if caps <= 0 or caps > 200 or r["name"] in FICTIONAL:
+        if caps <= 0 or caps > 250 or r["name"] in FICTIONAL:
             continue
+        # Unusual figures can be real (Ronaldo, Messi, Haaland) or junk: only use
+        # them to raise a player we already list, and only by a believable step
+        odd = caps > 200
         if goals is not None:
             born = int(r["birth_year"]) if r["birth_year"].isdigit() else 0
             # Wikidata sometimes has club or cap counts in the goals field
             if goals < 0 or goals > 130 or goals > caps * 1.5 or (born >= 1965 and caps >= 15 and goals >= 0.85 * caps):
-                goals = None
+                odd = True
         k = (r["qid"], r["team_qid"])
         old = best.get(k)
         if old is None or caps > old["caps"]:
-            best[k] = dict(name=re.sub(r'\s*["“][^"”]*["”]\s*', " ", r["name"]).strip(), tm=r.get("transfermarkt_id", ""), country=country_of(team), caps=caps, goals=goals,
+            best[k] = dict(name=re.sub(r'\s*["“][^"”]*["”]\s*', " ", r["name"]).strip(), tm=r.get("transfermarkt_id", ""), country=country_of(team), caps=caps, goals=goals, odd=odd,
                            pos=pos_of(r["positions"].split("/")))
 
     added, updated = [], 0
@@ -170,6 +174,14 @@ def main():
             i = by_key.get((norm(p["name"]), c))
         if i is None:
             i = by_key.get((words(p["name"]), c))
+        if p["odd"] and i is not None:
+            m = re.match(r"^(\d+)(caps|ig)$", lines[i][2])
+            new = m and (p["caps"] if m.group(2) == "caps" else p["goals"])
+            if new and int(m.group(1)) < new <= int(m.group(1)) * 1.5 + 5:
+                lines[i][2] = f"{new}{m.group(2)}"; updated += 1
+            continue
+        if p["odd"]:
+            stats["unbelievable figures"] += 1; continue
         if i is not None and p["tm"] and ids_of[i] and p["tm"] not in ids_of[i]:
             # Same name, different player (Transfermarkt IDs differ). The game
             # can only hold one of them, so keep whichever scores more.
@@ -211,6 +223,17 @@ def main():
         by_key[key] = len(lines) - 1
         by_key.setdefault((words(p["name"]), c), len(lines) - 1)
         added.append(p)
+
+    # Goals counted match by match in an independent record: nobody can have fewer
+    floor = {}
+    for row in csv.DictReader(open(FLOOR, encoding="utf-8"), delimiter="\t"):
+        floor[(norm(row["name"]), row["country"])] = int(row["goals"])
+    raised = 0
+    for l in lines:
+        n = floor.get((norm(l[0]), l[3]), 0)
+        if l[2].endswith("ig") and int(l[2][:-2]) < n:
+            l[2] = f"{n}ig"; raised += 1
+    print("raised to the match-by-match count:", raised)
 
     lines.sort(key=lambda l: (norm(l[0]), l[3]))
     with open(INTL, "w", encoding="utf-8", newline="\n") as f:
