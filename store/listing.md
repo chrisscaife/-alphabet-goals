@@ -30,7 +30,7 @@ SIX WAYS TO PLAY
 • Most goals wins: go big. Strikers who scored hundreds are gold.
 • Fewest goals wins: name the players who barely scored. But pick someone who never scored and it costs you 15.
 • Goalkeepers: every letter is a keeper, and you score his clean sheets.
-• Clubs: every letter comes with a club, e.g. A: Arsenal. Name a player who played for it and score his Premier League goals. If nobody can think of one, the letter is free.
+• Clubs: every letter comes with a club, e.g. A: Arsenal. Name a player who played for it and score his Premier League goals.
 • Two letters: Europe: you're given two letters like Z Z. Name any player from England or Europe with those initials (Zinédine Zidane!). 10 points plus his career goals, assists or clean sheets.
 • International edition: players from every national team, with one letter, two letters, or a different country for each letter. Forwards score their international goals; everyone else scores their caps.
 
@@ -40,6 +40,7 @@ BUILT FOR PLAYING WITH FRIENDS
 • Turn alerts tell you when it's your go.
 • Typo? It asks "Did you mean…?"
 • No repeats. Once a player is named, he's gone.
+• Nobody can think of one? If you all pass, the letter is free.
 • Practise on your own any time, even offline.
 
 THOUSANDS OF PLAYERS

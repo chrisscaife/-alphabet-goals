@@ -95,9 +95,9 @@ function advance(g){
   skipDead(g);
   if(g.li>=roundsOf(g))g.phase="over";
 }
-// Clubs: if nobody can name a player for a letter, everyone's pass on it is free
+// If nobody can name a player for a letter, everyone's pass on it is free (every mode)
 function freeIfAllPassed(g,li){
-  if(!isClubs(g)||g.players.length<2)return;
+  if(g.mode!=="all"||g.players.length<2)return;
   const ts=g.turns.filter(t=>t.li===li);
   if(ts.length<g.players.length||!ts.every(t=>t.pass&&!t.skip&&!t.wrong))return;
   for(const t of ts){if(t.pts){g.players[t.pi].score-=t.pts;t.pts=0}t.free=true}
@@ -138,9 +138,11 @@ const labelAt=(g,li)=>isPairs(g)?pairOf(g,li).join("").toUpperCase():LETTERS[li]
 const unit=n=>isPairs()||isIntl()?(n===1?"point":"points"):isKeep()?(n===1?"clean sheet":"clean sheets"):(n===1?"goal":"goals");
 const ptsFor=(g,goals)=>isLow(g)&&goals===0?LOW_PENALTY:goals;
 const ptsOf=t=>t.pts!=null?t.pts:t.goals;
-// Passing or skipping costs 15: minus 15 normally, plus 15 when fewest wins
+// The same in every mode: a pass costs 15, a wrong player costs 25 and your go.
+// Both are taken off your score, or added on when fewest wins.
 const passPts=g=>isLow(g)?LOW_PENALTY:-LOW_PENALTY;
-const WRONG_CTRY=50;
+const WRONG_PENALTY=25;
+const wrongPts=g=>isLow(g)?WRONG_PENALTY:-WRONG_PENALTY;
 const signed=n=>n<0?"−"+(-n):"+"+n;
 const ranked=()=>S.players.map((p,i)=>({...p,i})).sort((a,b)=>isLow()?a.score-b.score:b.score-a.score);
 const curPos=()=>isPairs()||isCtry()||isClubs()?null:isKeep()?"G":(S.positions?S.positions[S.li]:null);
@@ -235,6 +237,13 @@ function candidates(q,idx){idx=idx||pool();
   }
   return m;
 }
+// A typed first name that isn't his ("Gary Kane" for Harry Kane): ask, never assume
+function looseName(q,p){
+  const k=K(q),t=k.split(" ");
+  if(t.length<2||!p.first)return false;
+  if([p.key,p.key2,p.aliasK,p.surK,p.lastK,p.alt].includes(k))return false;
+  return t[0].length>1&&p.first.slice(0,3)!==t[0].slice(0,3);
+}
 function lev(a,b){if(Math.abs(a.length-b.length)>3)return 9;const d=[...Array(b.length+1).keys()];
   for(let i=1;i<=a.length;i++){let prev=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=t}}return d[b.length]}
 function fuzzy(q,L){const idx=pool();
@@ -312,9 +321,7 @@ function renderGame(){
   if(over){$("onball").textContent="Full time";$("onball").className="label";$("who").textContent="Match over";$("hint").textContent="Start a new game to play again."}
   else{const mine=myTurn();$("onball").textContent=mine?"Your turn":"On the ball";$("onball").className="label"+(mine?" yourturn":"");
     $("who").textContent=cur?cur.name:"";$("hint").textContent=(PR?"First name "+pr[0]+", surname "+pr[1]+" · round "+(S.li+1)+" of "+roundsOf(S):(curClub()?"A player who played for "+curClub()+" whose surname begins with ":curCtry()?"A player from "+curCtry()+" whose surname begins with ":curPos()?"A "+POSN[curPos()].toLowerCase()+" whose surname begins with ":"Surname beginning with ")+L)+(S.mode==="all"&&S.players.length>1?" · turn "+turnNo(S)+" of "+S.players.length:"")}
-  $("skipL").hidden=PR&&S.mode==="relay";
   $("pass").textContent="Pass ("+signed(passPts(S))+")";
-  $("skipL").textContent="Skip letter ("+signed(passPts(S))+")";
   const P=!over&&(curClub()||curCtry()||curPos());$("posPill").hidden=!P;if(P)$("posPill").textContent=curClub()||curCtry()||POSN[P];
   const canAct=!over&&myTurn();
   $("controls").hidden=!canAct;$("waiting").hidden=canAct||over;
@@ -330,7 +337,7 @@ function renderTable(){
 function renderLog(){
   const nm=i=>S.players[i]?S.players[i].name:"?";
   const items=[...S.turns].reverse();
-  $("log").innerHTML=items.length?items.map(t=>`<div><span class="L">${t.letter}${t.club?'<span class="pt">'+esc(t.club)+'</span>':t.ctry?'<span class="pt">'+esc(t.ctry)+'</span>':t.pos?'<span class="pt">'+t.pos.replace("F","ST").replace("D","DEF").replace("M","MID")+'</span>':""}</span><span class="n ${t.pass?"pass":""}">${esc(nm(t.pi))}: ${t.skip?"skipped "+t.letter+" for everyone":t.pass?(t.free?"passed (nobody had one, so it's free)":"passed"):t.wrong?esc(t.name)+(t.club?" (wrong club)":" (wrong country)"):esc(t.name)}</span><span class="gl">${t.wrong||t.pass?(t.pts?signed(t.pts):"–"):ptsOf(t)!==t.goals?"0 → "+signed(ptsOf(t)):"+"+t.goals}</span></div>`).join(""):'<div><span class="L">–</span><span class="n pass">No turns yet.</span><span></span></div>';
+  $("log").innerHTML=items.length?items.map(t=>`<div><span class="L">${t.letter}${t.club?'<span class="pt">'+esc(t.club)+'</span>':t.ctry?'<span class="pt">'+esc(t.ctry)+'</span>':t.pos?'<span class="pt">'+t.pos.replace("F","ST").replace("D","DEF").replace("M","MID")+'</span>':""}</span><span class="n ${t.pass?"pass":""}">${esc(nm(t.pi))}: ${t.skip?"skipped "+t.letter+" for everyone":t.pass?(t.free?"passed (nobody had one, so it's free)":"passed"):t.wrong?esc(t.name)+" ("+(t.why||(t.club?"wrong club":"wrong country"))+")":esc(t.name)}</span><span class="gl">${t.wrong||t.pass?(t.pts?signed(t.pts):"–"):ptsOf(t)!==t.goals?"0 → "+signed(ptsOf(t)):"+"+t.goals}</span></div>`).join(""):'<div><span class="L">–</span><span class="n pass">No turns yet.</span><span></span></div>';
 }
 function renderResult(){
   const order=ranked();
@@ -427,15 +434,28 @@ function play(name,key,goals,reveal){
   }
 }
 const retry=()=>{hideChoices();$("pname").focus();$("pname").select()};
+// A real player who doesn't fit: costs 25 and your go. why: short reason for the match log
+function chargeWrong(p,why,text){
+  const li=S.li,pi=S.pi;
+  if(S.used.includes(uidOf(p))){flash(p.name+" has already been named this game.","err");return}
+  if(commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;
+    const pts=wrongPts(g);
+    g.turns.push({letter:labelAt(g,li),pos:!isCtry(g)&&!isClubs(g)&&g.positions?g.positions[li]:"",ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,name:p.name,goals:0,pts,pass:false,wrong:true,why,li});
+    g.players[pi].score+=pts;advance(g)}))
+    flash(text+" "+signed(wrongPts(S))+" points.","err");
+}
 function submit(){
   if(isPairs())return submitPairs();
   const q=$("pname").value.trim(),L=LETTERS[S.li],l=L.toLowerCase();
   hideChoices();
   if(!q){flash("Type a player's name first, or pass.","err");return}
-  const all=candidates(q);
-  if(isKeep()&&!all.length){
-    const out=candidates(q,IDX).filter(p=>p.letters.has(l));
-    if(out.length){flash((out.length===1?out[0].name:q)+" isn't a goalkeeper. Name a keeper.","err");return}
+  const found=candidates(q),loose=found.filter(p=>looseName(q,p)),all=found.filter(p=>!loose.includes(p));
+  if(isKeep()&&!found.length){
+    const out=candidates(q,IDX).filter(p=>p.letters.has(l)&&!looseName(q,p));
+    // only charge for a name we're sure of: a surname alone could be a keeper we don't have
+    const sure=out.find(p=>[p.key,p.key2,p.aliasK].includes(K(q)));
+    if(sure){chargeWrong(sure,"not a keeper",sure.name+" isn't a goalkeeper.");return}
+    if(out.length){flash("Can't find a goalkeeper called "+q+". Type his full name, or pass.","err");return}
   }
   const fit=all.filter(p=>p.letters.has(l));
   if(all.length&&!fit.length){flash(all[0].name+"'s surname doesn't start with "+L+".","err");return}
@@ -444,22 +464,17 @@ function submit(){
   if(CL&&fit.length&&!fit.some(p=>clubsOf(p).includes(CL))){
     const known=fit.filter(p=>clubsOf(p).length);
     if(!known.length){flash("We don't have club records for "+fit[0].name+". Try someone else, or pass.","err");return}
-    const who=known[0].name,cs=clubsOf(known[0]),li=S.li,pi=S.pi;
-    if(commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;
-      g.turns.push({letter:LETTERS[li],club:g.clubs[li],pi,name:who,goals:0,pts:-WRONG_CTRY,pass:false,wrong:true,li});
-      g.players[pi].score-=WRONG_CTRY;advance(g)}))
-      flash(who+" never played for "+CL+(cs.length<=4?" (his clubs: "+cs.join(", ")+")":"")+". −"+WRONG_CTRY+" points.","err");
+    const cs=clubsOf(known[0]);
+    chargeWrong(known[0],"wrong club",known[0].name+" never played for "+CL+(cs.length<=4?" (his clubs: "+cs.join(", ")+")":"")+".");
     return}
   if(C&&fit.length&&!fit.some(p=>ctryOf(p)===C)){
-    const cs=[...new Set(fit.map(ctryOf))].join(" / "),who=fit[0].name,li=S.li,pi=S.pi;
-    if(commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;
-      g.turns.push({letter:LETTERS[li],ctry:g.countries[li],pi,name:who,goals:0,pts:-WRONG_CTRY,pass:false,wrong:true,li});
-      g.players[pi].score-=WRONG_CTRY;advance(g)}))
-      flash(who+" played for "+cs+", not "+C+". −"+WRONG_CTRY+" points.","err");
+    const cs=[...new Set(fit.map(ctryOf))].join(" / ");
+    chargeWrong(fit[0],"wrong country",fit[0].name+" played for "+cs+", not "+C+".");
     return}
   const posFit=CL?fit.filter(p=>clubsOf(p).includes(CL)):C?fit.filter(p=>ctryOf(p)===C):P?fit.filter(p=>!p.pos||p.pos.includes(P)):fit;
   if(fit.length&&!posFit.length){
-    flash(fit.length===1?fit[0].name+" is listed as a "+posWords(fit[0].pos)+", not a "+want+".":"None of the players called "+q+" are listed as a "+want+".","err");return}
+    chargeWrong(fit.find(p=>!S.used.includes(uidOf(p)))||fit[0],"wrong position",fit.length===1?fit[0].name+" is listed as a "+posWords(fit[0].pos)+", not a "+want+".":"None of the players called "+q+" are listed as a "+want+".");
+    return}
   if(posFit.length){
     const free=posFit.filter(p=>!S.used.includes(uidOf(p)));
     if(!free.length){flash(fit[0].name+" has already been named this game.","err");return}
@@ -469,19 +484,16 @@ function submit(){
     return;
   }
   if(!genericLetterOK(q,L)){flash(q+"'s surname doesn't start with "+L+".","err");return}
-  const fz=(fuzzy(q,L)||[]).filter(p=>!S.used.includes(uidOf(p))&&(!P||!p.pos||p.pos.includes(P))&&(!C||ctryOf(p)===C)&&(!CL||clubsOf(p).includes(CL))).sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
+  const fz=(loose.length?loose.filter(p=>p.letters.has(l)):fuzzy(q,L)||[]).filter(p=>!S.used.includes(uidOf(p))&&(!P||!p.pos||p.pos.includes(P))&&(!C||ctryOf(p)===C)&&(!CL||clubsOf(p).includes(CL))).sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
   if(fz.length){
     showChoices(fz.length===1?"Did you mean "+fz[0].name+"?":"Did you mean one of these?",
       fz.map(p=>[fz.length===1?"Yes, "+plabel(p):plabel(p),()=>playOne(p),fz.length===1]).concat([["No, let me retype",retry]]));
     return;
   }
-  flash("Can't find "+(isKeep()?"a goalkeeper":CL?"a "+CL+" player":C?"a player from "+C:isIntl()?"an international player":"a player")+" called "+q+" in our list. Check the spelling and try again, or pass.","err");
+  flash("Can't find "+(isKeep()?"a goalkeeper":CL?"a player from "+CL:C?"a player from "+C:isIntl()?"an international player":"a player")+" called "+q+" in our list. Check the spelling and try again, or pass.","err");
 }
 $("submit").onclick=submit;
 $("pass").onclick=()=>{const li=S.li,pi=S.pi;commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;const pts=passPts(g);g.turns.push({letter:labelAt(g,li),pos:!isPairs(g)&&!isCtry(g)&&!isClubs(g)&&g.positions?g.positions[li]:"",ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,pass:true,goals:0,pts,li});g.players[pi].score+=pts;advance(g)})};
-$("skipL").onclick=()=>{const li=S.li,pi=S.pi,L=LETTERS[li];commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;
-  if(isPairs(g)&&g.mode==="relay")return "Use Pass in Two letters relay.";
-  const LB=labelAt(g,li),pts=passPts(g);g.turns.push({letter:LB,ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,skip:true,pass:true,goals:0,pts,li,prevPi:pi});g.players[pi].score+=pts;g.skipped.push(LB);if(g.mode==="all"){settleTurn(g);return}g.li++;skipDead(g);if(g.li>=roundsOf(g))g.phase="over"})};
 const toLobby=()=>commit(g=>{g.phase="lobby";g.li=0;g.pi=0;g.turns=[];g.skipped=[];g.used=[];g.players=[]});
 $("restart").onclick=()=>$("confirmRow").hidden=false;
 $("noRestart").onclick=()=>$("confirmRow").hidden=true;
@@ -535,7 +547,7 @@ function submitPairs(){
   const SET=curSet();
   if(!SET||!SET.idx){flash("Still loading the player list. Try again in a second.","");loadFor(S).then(render).catch(()=>{});return}
   const [f,s2]=pairOf(S,S.li),F=f.toUpperCase(),S2=s2.toUpperCase();
-  const all=candidates(q,SET.idx);
+  const found=candidates(q,SET.idx),loose=found.filter(p=>looseName(q,p)),all=found.filter(p=>!loose.includes(p));
   const fit=all.filter(p=>p.first&&p.first[0]===f&&p.letters.has(s2));
   const tw=K(q).split(" "),typedFits=tw.length>=2&&tw[0][0]===f&&tw.slice(1).some(x=>x[0]===s2);
   if(all.length&&!fit.length&&!typedFits){flash((all.length===1?all[0].name:q)+" doesn't match "+F+" "+S2+". First name must start with "+F+" and surname with "+S2+".","err");return}
@@ -554,6 +566,8 @@ function submitPairs(){
   for(const p of pairPool(f,s2)){if(S.used.includes(uidOf(p)))continue;
     const d=Math.min(lev(k,p.key),lev(w[w.length-1],p.lastK)+1);
     if(d<best){best=d;hits=[p]}else if(d===best)hits.push(p)}
+  const nearBy=loose.filter(p=>p.first&&p.first[0]===f&&p.letters.has(s2)&&!S.used.includes(uidOf(p)));
+  if(nearBy.length){hits=nearBy;best=0}
   if(best<=lim&&hits.length){hits=hits.sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
     showChoices(hits.length===1?"Did you mean "+hits[0].name+"?":"Did you mean one of these?",
       hits.map(p=>[hits.length===1?"Yes, "+plabel(p):plabel(p),()=>playPair(p),hits.length===1]).concat([["No, let me retype",retry]]));return}
