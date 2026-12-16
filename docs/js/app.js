@@ -326,7 +326,7 @@ function renderGame(){
   const canAct=!over&&myTurn();
   $("controls").hidden=!canAct;$("waiting").hidden=canAct||over;
   if(!canAct&&!over&&cur)$("waiting").textContent=(inGame?"":"You're watching this match and can join the next one. ")+"Waiting for "+cur.name+(PR?" to name a player with initials "+pr[0]+" "+pr[1]+"…":(curClub()?" to pick a "+curClub()+" player beginning with "+L+"…":curCtry()?" to pick a player from "+curCtry()+" beginning with "+L+"…":" to pick a "+(curPos()?POSN[curPos()].toLowerCase():"player")+" beginning with "+L+"…"));
-  renderTable();renderLog();
+  renderTable();renderLog();renderAway();
 }
 function renderTable(){
   const order=ranked();
@@ -337,7 +337,7 @@ function renderTable(){
 function renderLog(){
   const nm=i=>S.players[i]?S.players[i].name:"?";
   const items=[...S.turns].reverse();
-  $("log").innerHTML=items.length?items.map(t=>`<div><span class="L">${t.letter}${t.club?'<span class="pt">'+esc(t.club)+'</span>':t.ctry?'<span class="pt">'+esc(t.ctry)+'</span>':t.pos?'<span class="pt">'+t.pos.replace("F","ST").replace("D","DEF").replace("M","MID")+'</span>':""}</span><span class="n ${t.pass?"pass":""}">${esc(nm(t.pi))}: ${t.skip?"skipped "+t.letter+" for everyone":t.pass?(t.free?"passed (nobody had one, so it's free)":"passed"):t.wrong?esc(t.name)+" ("+(t.why||(t.club?"wrong club":"wrong country"))+")":esc(t.name)}</span><span class="gl">${t.wrong||t.pass?(t.pts?signed(t.pts):"–"):ptsOf(t)!==t.goals?"0 → "+signed(ptsOf(t)):"+"+t.goals}</span></div>`).join(""):'<div><span class="L">–</span><span class="n pass">No turns yet.</span><span></span></div>';
+  $("log").innerHTML=items.length?items.map(t=>`<div><span class="L">${t.letter}${t.club?'<span class="pt">'+esc(t.club)+'</span>':t.ctry?'<span class="pt">'+esc(t.ctry)+'</span>':t.pos?'<span class="pt">'+t.pos.replace("F","ST").replace("D","DEF").replace("M","MID")+'</span>':""}</span><span class="n ${t.pass?"pass":""}">${esc(nm(t.pi))}: ${t.skip?"skipped "+t.letter+" for everyone":t.pass?("passed"+(t.by?" (by "+esc(t.by)+", while away)":"")+(t.free?" (nobody had one, so it's free)":"")):t.wrong?esc(t.name)+" ("+(t.why||(t.club?"wrong club":"wrong country"))+")":esc(t.name)}</span><span class="gl">${t.wrong||t.pass?(t.pts?signed(t.pts):"–"):ptsOf(t)!==t.goals?"0 → "+signed(ptsOf(t)):"+"+t.goals}</span></div>`).join(""):'<div><span class="L">–</span><span class="n pass">No turns yet.</span><span></span></div>';
 }
 function renderResult(){
   const order=ranked();
@@ -493,7 +493,45 @@ function submit(){
   flash("Can't find "+(isKeep()?"a goalkeeper":CL?"a player from "+CL:C?"a player from "+C:isIntl()?"an international player":"a player")+" called "+q+" in our list. Check the spelling and try again, or pass.","err");
 }
 $("submit").onclick=submit;
-$("pass").onclick=()=>{const li=S.li,pi=S.pi;commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;const pts=passPts(g);g.turns.push({letter:labelAt(g,li),pos:!isPairs(g)&&!isCtry(g)&&!isClubs(g)&&g.positions?g.positions[li]:"",ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,pass:true,goals:0,pts,li});g.players[pi].score+=pts;advance(g)})};
+function passTurn(g,li,pi,by){
+  const pts=passPts(g),t={letter:labelAt(g,li),pos:!isPairs(g)&&!isCtry(g)&&!isClubs(g)&&g.positions?g.positions[li]:"",ctry:isCtry(g)&&g.countries?g.countries[li]:"",club:isClubs(g)&&g.clubs?g.clubs[li]:"",pi,pass:true,goals:0,pts,li};
+  if(by)t.by=by;
+  g.turns.push(t);g.players[pi].score+=pts;advance(g);
+}
+$("pass").onclick=()=>{const li=S.li,pi=S.pi;commit(g=>{const e=turnGuard(g,li,pi);if(e)return e;passTurn(g,li,pi)})};
+/* ---------- someone's disappeared: anyone in the match can pass for them ----------
+   After 2 minutes on the same go. If they were passed for last time and haven't been back
+   since, 15 seconds is enough. Built here, not in index.html, so it can't clash with an older cached page. */
+const AWAY_MS=120000,STILL_AWAY_MS=15000;
+let awayKey="",awaySince=0,awayAsk=false;
+const awayBox=document.createElement("div");awayBox.id="awayBox";awayBox.className="row";awayBox.hidden=true;awayBox.style.marginTop="12px";awayBox.style.justifyContent="center";
+$("waiting").after(awayBox);
+const awayTurnKey=()=>S.phase==="playing"?ROOM+":"+S.li+":"+S.pi+":"+S.turns.length:"";
+function awayReady(){
+  const p=S.players[S.pi];
+  if(S.phase!=="playing"||!p||p.guest||p.dev===ME||!S.players.some(x=>x.dev===ME))return false;
+  const last=S.turns.filter(t=>t.pi===S.pi).pop();
+  return Date.now()-awaySince>=(last&&last.by?STILL_AWAY_MS:AWAY_MS);
+}
+function renderAway(){
+  const k=awayTurnKey();if(k!==awayKey){awayKey=k;awaySince=Date.now();awayAsk=false}
+  const show=awayReady(),state=show?k+awayAsk:"";
+  awayBox.hidden=!show;
+  if(awayBox.dataset.state===state)return; // don't swap buttons under someone's finger
+  awayBox.dataset.state=state;awayBox.innerHTML="";
+  if(!show)return;
+  const p=S.players[S.pi],li=S.li,pi=S.pi;
+  const btn=(label,fn,primary)=>{const b=document.createElement("button");b.type="button";b.textContent=label;if(primary)b.className="primary";b.onclick=fn;awayBox.appendChild(b)};
+  if(!awayAsk){btn("Pass for "+p.name+" ("+signed(passPts(S))+")",()=>{awayAsk=true;renderAway()});return}
+  const q=document.createElement("span");q.textContent="Pass for "+p.name+"? It costs them 15 points, like any pass.";awayBox.appendChild(q);
+  btn("Yes, pass",()=>{
+    const me=S.players.find(x=>x.dev===ME);
+    const ok=commit(g=>{if(awayTurnKey()!==k||g.phase!=="playing"||g.li!==li||g.pi!==pi)return "That turn has moved on.";passTurn(g,li,pi,me?me.name:"a mate")});
+    if(ok)flash("Passed for "+p.name+".","ok");
+  },true);
+  btn("Keep waiting",()=>{awayAsk=false;awaySince=Date.now();renderAway()});
+}
+setInterval(()=>{if(ROOM&&S.phase==="playing")renderAway()},1000);
 const toLobby=()=>commit(g=>{g.phase="lobby";g.li=0;g.pi=0;g.turns=[];g.skipped=[];g.used=[];g.players=[]});
 $("restart").onclick=()=>$("confirmRow").hidden=false;
 $("noRestart").onclick=()=>$("confirmRow").hidden=true;
@@ -503,6 +541,7 @@ $("seeTable").onclick=()=>{viewTable=true;render()};
 
 /* ---------- Two letters (Europe) and International edition ---------- */
 const SETS={};
+const DATA_V="1.2.0"; // change when the player lists change
 const setFile=g=>isIntl(g)?"intl.txt":"europe.txt";
 const curSet=()=>SETS[setFile(S)];
 const uidOf=p=>p.uid||p.key;
@@ -513,7 +552,7 @@ function loadFor(g){
   if(SETS[file]&&SETS[file].idx)return Promise.resolve(SETS[file]);
   if(SETS[file]&&SETS[file].loading)return SETS[file].loading;
   const st=SETS[file]={};
-  st.loading=fetch(file).then(r=>{if(!r.ok)throw new Error("load");return r.text()}).then(txt=>{
+  st.loading=fetch(file+"?v="+DATA_V).then(r=>{if(!r.ok)throw new Error("load");return r.text()}).then(txt=>{
     const list=[],extra=[];
     for(const line of txt.split("\n")){if(!line)continue;const [name,pos,b,country]=line.split("|");
       const m=b?b.match(/^(\d+)(g|a|cs|pg|pa|pcs|dcs|ecs|xg|xcs|ea|ig|caps)$/):null;list.push([name,m?+m[1]:0,pos||""]);extra.push([m?m[2]:"",country||""])}

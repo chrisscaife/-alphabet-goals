@@ -12,6 +12,9 @@ import collections, csv, re, unicodedata
 INTL = "docs/intl.txt"
 SNAP = "data/wikidata_intl.tsv"
 FLOOR = "data/intl_goal_counts.tsv"  # from tools/count_intl_goals.py
+# Checked by hand against Wikipedia's list of men with 50+ international goals
+# (17 November 2026). "exact" replaces our figure, "min" only ever raises it.
+CHECKED = "data/intl_goals_checked.tsv"
 TMIDS = "data/intl_transfermarkt_ids.tsv"  # existing lines -> Transfermarkt player IDs
 
 # Teams that are not senior men's national sides (B teams, regions, selections).
@@ -234,6 +237,14 @@ def main():
         if l[2].endswith("ig") and int(l[2][:-2]) < n:
             l[2] = f"{n}ig"; raised += 1
     print("raised to the match-by-match count:", raised)
+
+    at = {(norm(l[0]), l[3]): l for l in lines}
+    for row in csv.DictReader(open(CHECKED, encoding="utf-8"), delimiter="\t"):
+        l, g = at.get((norm(row["name"]), row["country"])), int(row["goals"])
+        if l is None:
+            lines.append([row["name"], "F", f"{g}ig", row["country"]])
+        elif l[2].endswith("ig") and (row["rule"] == "exact" or int(l[2][:-2]) < g):
+            l[2] = f"{g}ig"
 
     lines.sort(key=lambda l: (norm(l[0]), l[3]))
     with open(INTL, "w", encoding="utf-8", newline="\n") as f:

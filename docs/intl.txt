@@ -205,6 +205,7 @@ Abdul Hamid Bassiouny|F|3ig|Egypt
 Abdul Kader Kardaghli|M|102caps|Syria
 Abdul Kader Keïta|M|72caps|Cote d'Ivoire
 Abdul Kader Kerdeghly|M|5caps|Syria
+Abdul Kadir|F|70ig|Indonesia
 Abdul Karim Ahmed|D|1caps|Ghana
 Abdul Khalili|M|11caps|Sweden
 Abdul Latif Helou|M|2caps|Syria
@@ -1371,7 +1372,7 @@ Aleksandar Lukovic|D|28caps|Serbia
 Aleksandar Luković|D|4caps|Serbia and Montenegro
 Aleksandar Markov|D|20caps|Bulgaria
 Aleksandar Mitreski|D|34caps|North Macedonia
-Aleksandar Mitrovic|F|62ig|Serbia
+Aleksandar Mitrovic|F|64ig|Serbia
 Aleksandar Palocevic|M|1caps|Serbia
 Aleksandar Pantić|D|2caps|Serbia and Montenegro
 Aleksandar Pavlovic|M|17caps|Germany
@@ -2058,6 +2059,7 @@ Ali Ansarian|D|6caps|Iran
 Ali Artuner|G|24caps|Türkiye
 Ali Asad|M|65caps|Qatar
 Ali Asghar Modir Roosta|F|18ig|Iran
+Ali Ashfaq|F|58ig|Maldives
 Ali Askar Lali|M|25caps|Afghanistan
 Ali Badavi|D|26caps|Iran
 Ali Baghmisheh|F|0ig|Iran
@@ -2074,7 +2076,7 @@ Ali Boulebda|F|0ig|Algeria
 Ali Boumnijel|G|51caps|Tunisia
 Ali Boussaboun|F|0ig|Morocco
 Ali Çoban|D|7caps|Türkiye
-Ali Daei|F|109ig|Iran
+Ali Daei|F|108ig|Iran
 Ali El Atat|M|16caps|Lebanon
 Ali El Omari|F|0ig|Morocco
 Ali Elkhattabi|F|1ig|Morocco
@@ -2106,6 +2108,7 @@ Ali Khaddafi|M|2caps|Togo
 Ali Lajami|D|21caps|Saudi Arabia
 Ali Latifi|F|0ig|Iran
 Alì Lolli|D|3caps|Iran
+Ali Mabkhout|F|85ig|United Arab Emirates
 Ali Madan|M|76caps|Bahrain
 Ali Maher|F|11ig|Egypt
 Ali Maia|D|1caps|Syria
@@ -2233,7 +2236,7 @@ Almir Gredić|F|0ig|Bosnia-Herzegovina
 Almir Memić|F|0ig|Bosnia-Herzegovina
 Almir Tolja|G|15caps|Bosnia-Herzegovina
 Almir Turkovic|F|0ig|Bosnia-Herzegovina
-Almoez Ali|F|60ig|Qatar
+Almoez Ali|F|61ig|Qatar
 Almog Cohen|M|13caps|Israel
 Alo Bärengrub|D|48caps|Estonia
 Alo Dupikov|F|0ig|Estonia
@@ -4483,7 +4486,7 @@ Badar Al Mahruqy|D|8caps|Oman
 Badar Al-Maimani|M|48caps|Oman
 Badara Sène|M|4caps|Senegal
 Badavi Guseynov|D|78caps|Azerbaijan
-Bader Al-Mutawa|F|51ig|Kuwait
+Bader Al-Mutawa|F|56ig|Kuwait
 Bader Munshi|M|1caps|Saudi Arabia
 Bader Najem|F|0ig|Kuwait
 Bader Yaqoot|D|1caps|United Arab Emirates
@@ -6321,7 +6324,7 @@ Carlos Pachamé|M|10caps|Argentina
 Carlos Paes|M|2caps|Honduras
 Carlos Palacios|D|6caps|Honduras
 Carlos Parente|M|2caps|Portugal
-Carlos Pavón|F|67ig|Honduras
+Carlos Pavón|F|57ig|Honduras
 Carlos Pedro Silva Morais|M|20caps|Cape Verde
 Carlos Peña|M|19caps|Mexico
 Carlos Peruena|D|4caps|Uruguay
@@ -6341,7 +6344,7 @@ Carlos Rodrigues|M|3caps|Portugal
 Carlos Rodríguez|M|61caps|Mexico
 Carlos Rojas|M|8caps|Chile
 Carlos Romero|F|4ig|Uruguay
-Carlos Ruiz|F|55ig|Guatemala
+Carlos Ruiz|F|68ig|Guatemala
 Carlos Salcedo|D|48caps|Mexico
 Carlos Salcido|D|124caps|Mexico
 Carlos Sánchez|M|88caps|Colombia
@@ -7354,6 +7357,7 @@ Con Purser|D|1caps|Australia
 Conchita Rotchen|D|4caps|Argentina
 Conduelo Píriz|M|7caps|Uruguay
 Cong Phuong Nguyen|F|34ig|Vietnam
+Công Vinh Lê|F|51ig|Vietnam
 Coniah Boyce-Clarke|G|1caps|Jamaica
 Connor Barron|M|1caps|Scotland
 Connor Metcalfe|D|40caps|Australia
@@ -8496,7 +8500,7 @@ David Unsworth|D|6caps|England
 David Vanole|G|13caps|United States
 David Vaughan|M|42caps|Wales
 David Vazquez|M|17caps|United States
-David Villa|F|67ig|Spain
+David Villa|F|59ig|Spain
 David Wagner|F|0ig|United States
 David Wallace|M|5caps|New Zealand
 David Watson|D|65caps|England
@@ -10969,7 +10973,7 @@ Erland Johnsen|D|24caps|Norway
 Erlend Dahl Reitan|D|7caps|Norway
 Erlend Hanstveit|D|5caps|Norway
 Erling Gustavsen|F|0ig|Norway
-Erling Haaland|F|65ig|Norway
+Erling Haaland|F|68ig|Norway
 Erling Maartmann|F|0ig|Norway
 Erling Meirik|M|13caps|Norway
 Erling Nielsen|M|3caps|Denmark
@@ -14058,7 +14062,7 @@ Gocha Gogrichiani|F|2ig|Georgia
 Gocha Jamarauli|M|62caps|Georgia
 Godfred Donsah|M|1caps|Ghana
 Godfrey Baniau|G|1caps|Papua New Guinea
-Godfrey Chitalu|F|76ig|Zambia
+Godfrey Chitalu|F|79ig|Zambia
 Godfrey Denis Armel|D|23caps|Seychelles
 Godfrey Kisitu|M|1caps|Uganda
 Godfrey Ssali|M|8caps|Uganda
@@ -15037,7 +15041,7 @@ Harry Hood|F|1ig|Scotland
 Harry Johnson|M|6caps|England
 Harry Johnston|D|10caps|England
 Harry Jones|D|1caps|England
-Harry Kane|F|91ig|England
+Harry Kane|F|93ig|England
 Harry Keough|D|19caps|United States
 Harry Kewell|F|17ig|Australia
 Harry Koch|D|9caps|Switzerland
@@ -15664,7 +15668,7 @@ Hesham Yakan|D|53caps|Egypt
 Hesler Phillips|F|1ig|Honduras
 Hetoa Kaio|M|2caps|Tuvalu
 Heung-chul Ham|G|42caps|Korea, South
-Heung-min Son|F|56ig|Korea, South
+Heung-min Son|F|59ig|Korea, South
 Heung-sil Lee|M|6caps|Korea, South
 Heurelho Gomes|G|11caps|Brazil
 Heviel Cordovés|F|1ig|Cuba
@@ -16521,7 +16525,7 @@ Imre Mathesz|M|12caps|Hungary
 Imre Payer|D|21caps|Hungary
 Imre Rapp|G|1caps|Hungary
 Imre Rokken|F|0ig|Hungary
-Imre Schlosser|F|58ig|Hungary
+Imre Schlosser|F|59ig|Hungary
 Imre Senkey|D|6caps|Hungary
 Imre Szabics|F|13ig|Hungary
 Imre Taussig|F|1ig|Hungary
@@ -17894,6 +17898,7 @@ Jarrad Branthwaite|D|8caps|England
 Jarrod Bowen|F|1ig|England
 Jarrod Smith|F|0ig|New Zealand
 Jarvin Skeete|F|2ig|Saint Lucia
+Jasem Al-Huwaidi|F|63ig|Kuwait
 Jasin Assehnoun|F|0ig|Finland
 Jasmin Agić|M|14caps|Croatia
 Jasmin Džeko|D|2caps|Yugoslavia
@@ -18820,7 +18825,7 @@ Joachim Imbrechts|G|2caps|Sweden
 Joachim Marx|F|10ig|Poland
 Joachim Mununga|F|0ig|DR Congo
 Joachim Standfest|D|34caps|Austria
-Joachim Streich|F|53ig|East Germany
+Joachim Streich|F|55ig|East Germany
 Joachim Yaw|M|18caps|Ghana
 Joahan Rodríguez|M|19caps|Mexico
 Joakim Mæhle|D|55caps|Denmark
@@ -22106,6 +22111,7 @@ Ki-wook Hwang|M|8caps|Korea, South
 Kian Hansen|D|2caps|Denmark
 Kianoush Rahmati|M|9caps|Iran
 Kianz Froese|M|2caps|Canada
+Kiatisuk Senamuang|F|71ig|Thailand
 Kiatprawut Saiwaeo|D|36caps|Thailand
 Kibonge Mafu|M|24caps|DR Congo
 Kick Smit|F|26ig|Netherlands
@@ -22523,7 +22529,7 @@ Kunda Tom|F|1ig|Cook Islands
 Kundai Benyu|M|2caps|Zimbabwe
 Kuniharu Nakamoto|D|5caps|Japan
 Kunimitsu Sekiguchi|M|3caps|Japan
-Kunishige Kamamoto|F|55ig|Japan
+Kunishige Kamamoto|F|75ig|Japan
 Kunitaka Sueoka|D|1caps|Japan
 Kuniya Daini|D|44caps|Japan
 Kunle Odunlami|D|12caps|Nigeria
@@ -24213,7 +24219,7 @@ Mailó|F|0ig|Cape Verde
 Maino Neri|M|8caps|Italy
 Majd Homsi|D|46caps|Syria
 Majdi Siddiq|M|36caps|Qatar
-Majed Abdullah|F|67ig|Saudi Arabia
+Majed Abdullah|F|72ig|Saudi Arabia
 Majed Al Haj|F|1ig|Syria
 Majed Rashed|M|21caps|United Arab Emirates
 Majeed Ashimeru|M|12caps|Ghana
@@ -27349,7 +27355,7 @@ Mohamed Ramadan|F|4ig|Egypt
 Mohamed Redouane Guemri|F|4ig|Algeria
 Mohamed Sabry|M|4caps|Egypt
 Mohamed Sakho|M|18caps|Guinea
-Mohamed Salah|F|67ig|Egypt
+Mohamed Salah|F|70ig|Egypt
 Mohamed Salah Al-Neel|F|0ig|Qatar
 Mohamed Salim|D|2caps|United Arab Emirates
 Mohamed Samadi|M|12caps|Morocco
@@ -27544,7 +27550,7 @@ Mojtaba Zarei|F|0ig|Iran
 Moké Diarra|M|8caps|Mali
 Moké Kajima|D|1caps|Congo
 Mokete Tsotetsi|D|1caps|South Africa
-Mokhtar Dahari|F|125ig|Malaysia
+Mokhtar Dahari|F|89ig|Malaysia
 Mokhtar Kechamli|D|10caps|Algeria
 Mokhtar Mokhtar|M|15caps|Egypt
 Mokhtar Naili|G|30caps|Tunisia
@@ -31079,6 +31085,7 @@ Phil Thompson|D|42caps|England
 Phil Traynor|F|0ig|New Zealand
 Phil Watson|D|1caps|Scotland
 Phil Woosnam|F|3ig|Wales
+Phil Younghusband|F|52ig|Philippines
 Philemon McCarthy|G|2caps|Ghana
 Philibert Dié Foneye|D|2caps|Cote d'Ivoire
 Philibert Smellinckx|D|19caps|Belgium
@@ -31305,7 +31312,7 @@ Pius Kolagano|D|15caps|Botswana
 Pius Ndiefi|F|2ig|Cameroon
 Piyachart Tamaphan|M|5caps|Thailand
 Piyaphon Bantao|D|15caps|Thailand
-Piyapong Pue-on|F|15ig|Thailand
+Piyapong Pue-on|F|70ig|Thailand
 Piyawat Thongman|F|2ig|Thailand
 Pizzi|M|17caps|Portugal
 Plamen Getov|M|25caps|Bulgaria
@@ -32714,7 +32721,7 @@ Robert Lamoot|F|2ig|Belgium
 Robert Leckie|F|0ig|Scotland
 Robert Lee Roberts|D|1caps|Wales
 Robert Lemaître|D|2caps|France
-Robert Lewandowski|F|89ig|Poland
+Robert Lewandowski|F|92ig|Poland
 Robert Lokossimbayé|M|8caps|Chad
 Robert Lüthi|F|1ig|Switzerland
 Robert Main|M|1caps|Scotland
@@ -34307,7 +34314,7 @@ Saoud Fath|D|40caps|Qatar
 Sarangapani Raman|F|1ig|India
 Sarawut Kanlayanabandit|D|2caps|Thailand
 Sarayoot Chaikamdee|F|31ig|Thailand
-Sardar Azmoun|F|57ig|Iran
+Sardar Azmoun|F|58ig|Iran
 Sarfo Gyamfi|M|4caps|Ghana
 Sarfraz Rasool|M|32caps|Pakistan
 Sargis Adamyan|F|2ig|Armenia
@@ -36002,7 +36009,7 @@ Stephen Wright|D|2caps|Scotland
 Steponas Darius|G|2caps|Lithuania
 Stere Adamache|G|7caps|Romania
 Stergos Marinos|D|1caps|Greece
-Stern John|F|69ig|Trinidad and Tobago
+Stern John|F|70ig|Trinidad and Tobago
 Stevan Bena|M|7caps|Yugoslavia
 Stevan Jovetić|F|37ig|Montenegro
 Stevan Ostojić|F|0ig|Yugoslavia
@@ -36275,6 +36282,7 @@ Sung-yong Choi|M|64caps|Korea, South
 Sung-yong Woo|F|6ig|Korea, South
 Sung-yueng Ki|M|110caps|Korea, South
 Súni Olsen|M|53caps|Faroe Islands
+Sunil Chhetri|F|95ig|India
 Sunny Anastasi|D|2caps|Malta
 Supachai Komsilp|D|12caps|Thailand
 Suphanat Mueanta|F|15ig|Thailand
@@ -40350,6 +40358,7 @@ Young-soo Park|G|1caps|Korea, South
 Young-sun Yun|D|7caps|Korea, South
 Young-woo Seol|D|35caps|Korea, South
 Younis Al Mushaifri|F|0ig|Oman
+Younis Mahmoud|F|57ig|Iraq
 Younis Mubarak Al Mahaijri|M|4caps|Oman
 Younn Zahary|D|20caps|Comoros
 Younous Oumouri|D|8caps|Madagascar
@@ -40361,6 +40370,7 @@ Yousef Adam|D|24caps|Qatar
 Yousef Al-Salem|F|3ig|Saudi Arabia
 Yousef Aymen|D|6caps|Qatar
 Yousef Hassan|G|9caps|Qatar
+Yousef Nasser|F|60ig|Kuwait
 Yousif Al Dakhi|D|5caps|Kuwait
 Youssef Aït Bennasser|M|23caps|Morocco
 Youssef Al Thuwaney|G|6caps|Kuwait
