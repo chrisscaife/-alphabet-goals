@@ -1018,6 +1018,7 @@ Alain Merchadier|D|5caps|France
 Alain Moizan|M|7caps|France
 Alain Montwani|F|0ig|Andorra
 Alain N'Kong|M|7caps|Cameroon
+Alain Ndizeye|D|18caps|Burundi
 Alain Nef|D|18caps|Switzerland
 Alain Rochat|D|42caps|Switzerland
 Alain Roche|D|25caps|France
@@ -1463,7 +1464,7 @@ Aleksandr Pushtov|D|10caps|Estonia
 Aleksandr Ryazantsev|M|5caps|Russia
 Aleksandr Samedov|M|53caps|Russia
 Aleksandr Selikhov|G|1caps|Russia
-Aleksandr Selyava|M|19caps|Belarus
+Aleksandr Selyava|M|21caps|Belarus
 Aleksandr Shadrin|F|1ig|Uzbekistan
 Aleksandr Shatskikh|F|0ig|Kazakhstan
 Aleksandr Sheshukov|M|1caps|Russia
@@ -1472,7 +1473,7 @@ Aleksandr Shmarko|D|2caps|Russia
 Aleksandr Shpakovsky|F|1ig|Soviet Union
 Aleksandr Sklyarov|D|2caps|Kazakhstan
 Aleksandr Sobolev|F|6ig|Russia
-Aleksandr Svirepa|D|1caps|Belarus
+Aleksandr Svirepa|D|2caps|Belarus
 Aleksandr Syomin|D|1caps|Soviet Union
 Aleksandr Tarkhanov|F|0ig|Soviet Union
 Aleksandr Tenyagin|F|0ig|Soviet Union
@@ -1795,7 +1796,7 @@ Alexandru Borbely|M|5caps|Romania
 Alexandru Bourceanu|M|27caps|Romania
 Alexandru Cheltuială|D|1caps|Moldova
 Alexandru Chipciu|D|50caps|Romania
-Alexandru Cicâldău|M|39caps|Romania
+Alexandru Cicâldău|M|43caps|Romania
 Alexandru Crețu|D|5caps|Romania
 Alexandru Cuedan|M|8caps|Romania
 Alexandru Curtianu|M|38caps|Moldova
@@ -2788,12 +2789,12 @@ Andrei Akimov|M|4caps|Russian Empire
 Andrei Bărbulescu|M|3caps|Romania
 Andrei Bogomolov|M|5caps|Kazakhstan
 Andrei Borissov|M|14caps|Estonia
-Andrei Borza|D|2caps|Romania
-Andrei Burcă|D|46caps|Romania
+Andrei Borza|D|3caps|Romania
+Andrei Burcă|D|47caps|Romania
 Andrei Cordea|F|0ig|Romania
 Andrei Cordoș|D|3caps|Romania
 Andrei Corneencov|M|22caps|Moldova
-Andrei Coubiș|D|3caps|Romania
+Andrei Coubiș|D|9caps|Romania
 Andrei Cristea|F|0ig|Romania
 Andrei Finonchenko|F|4ig|Kazakhstan
 Andrei Fyodorov|D|65caps|Uzbekistan
@@ -2824,7 +2825,7 @@ Andrei Piatnitski|M|5caps|CIS
 Andrei Piatnitski|M|10caps|Russia
 Andrei Piatnitski|M|1caps|Soviet Union
 Andrei Piatnitski|M|2caps|Uzbekistan
-Andrei Rațiu|D|34caps|Romania
+Andrei Rațiu|D|43caps|Romania
 Andrei Rezantsev|D|7caps|Uzbekistan
 Andrei Satsunkevich|G|18caps|Belarus
 Andrei Sepsi|G|4caps|Romania
@@ -3353,7 +3354,7 @@ Anton Hrušecký|M|3caps|Czechoslovakia
 Anton Idzkovsky|G|1caps|Soviet Union
 Anton Janda|D|10caps|Austria
 Anton Jongsma|M|4caps|Netherlands Antilles
-Anton Kavalioŭ|M|3caps|Belarus
+Anton Kavalioŭ|M|5caps|Belarus
 Anton Kinnander|F|0ig|Sweden
 Anton Kochenkov|G|1caps|Kyrgyzstan
 Anton Kralj|D|10caps|Sweden
@@ -3363,7 +3364,7 @@ Anton Kreß|F|0ig|Germany
 Anton Krivotsyuk|D|47caps|Azerbaijan
 Anton Kugler|D|7caps|Germany
 Anton Lens|M|2caps|Netherlands
-Anton Lukašoŭ|M|2caps|Belarus
+Anton Lukašoŭ|M|4caps|Belarus
 Anton Malatinský|M|10caps|Czechoslovakia
 Anton Malatinský|M|6caps|Slovakia
 Anton Moravčík|M|25caps|Czechoslovakia
@@ -3637,6 +3638,7 @@ Ara Hakobyan|F|7ig|Armenia
 Ara Nigoyan|D|3caps|Armenia
 Ara Petrosian|F|0ig|Cyprus
 Arael Argüellez|G|1caps|Cuba
+Arakaza MacArthur|G|28caps|Burundi
 Araken Patusca|F|0ig|Brazil
 Aram Hakobyan|F|1ig|Armenia
 Aram Voskanyan|F|0ig|Armenia
@@ -3667,7 +3669,7 @@ Archibald Clark Robertson|F|2ig|Scotland
 Archibald Rawlings|M|1caps|England
 Archibald Ritchie|D|1caps|Scotland
 Archie Baird|F|0ig|Scotland
-Archie Blue|F|0ig|Australia
+Archie Blue|F|4ig|Australia
 Archie Devine|F|1ig|Scotland
 Archie Gemmill|M|43caps|Scotland
 Archie Glen|M|2caps|Scotland
@@ -3978,7 +3980,7 @@ Artem Dovbyk|F|11ig|Ukraine
 Artem Dzyuba|F|31ig|Russia
 Artem Fedetskiy|D|53caps|Ukraine
 Artem Gromov|F|0ig|Ukraine
-Artem Kontsevoy|F|5ig|Belarus
+Artem Kontsevoy|F|6ig|Belarus
 Artem Kravets|F|7ig|Ukraine
 Artem Makarchuk|D|3caps|Russia
 Artem Milevskyi|F|8ig|Ukraine
@@ -4612,7 +4614,7 @@ Bartolomej Juraško|M|4caps|Czechoslovakia
 Bartosz Bereszyński|D|58caps|Poland
 Bartosz Bialkowski|G|1caps|Poland
 Bartosz Bosacki|D|20caps|Poland
-Bartosz Kapustka|M|21caps|Poland
+Bartosz Kapustka|M|22caps|Poland
 Bartosz Karwan|M|22caps|Poland
 Bartosz Rymaniak|D|1caps|Poland
 Bartosz Salamon|D|15caps|Poland
@@ -4629,6 +4631,7 @@ Basarab Panduru|M|22caps|Romania
 Basel Samih|G|1caps|Qatar
 Bashar Abdullah|F|75ig|Kuwait
 Bashar Bani Yaseen|D|94caps|Jordan
+Bashar Rasan|M|65caps|Iraq
 Bashir Saeed|D|57caps|United Arab Emirates
 Bashiru Gambo|M|4caps|Ghana
 Bashkim Kadrii|F|0ig|Denmark
@@ -4864,7 +4867,7 @@ Bent Skammelsrud|M|38caps|Norway
 Bent Sørensen|F|3ig|Denmark
 Bent Wolmar|D|6caps|Denmark
 Bentes|F|0ig|Portugal
-Bento|G|4caps|Brazil
+Bento|G|7caps|Brazil
 Benyamin Lam|M|2caps|Israel
 Beom-seok Oh|M|43caps|Korea, South
 Ber Groosjohan|M|14caps|Netherlands
@@ -5048,6 +5051,7 @@ Biao Mao|M|1caps|China
 Bibiano Zapirain|F|4ig|Uruguay
 Bibras Natcho|M|88caps|Israel
 Bidrece Azor|F|0ig|Haiti
+Bienvenue Kanakimana|F|8ig|Burundi
 Bigode|D|11caps|Brazil
 Bijan Zolfagharnasab|D|13caps|Iran
 Bijaya Gurung|F|3ig|Nepal
@@ -5449,7 +5453,7 @@ Bogdan Lobonț|G|86caps|Romania
 Bogdan Mara|M|11caps|Romania
 Bogdan Mitrea|D|1caps|Romania
 Bogdan Pătrașcu|M|2caps|Romania
-Bogdan Racovițan|D|5caps|Romania
+Bogdan Racovițan|D|6caps|Romania
 Bogdan Shershun|D|4caps|Ukraine
 Bogdan Stancu|F|14ig|Romania
 Bogdan Stelea|G|91caps|Romania
@@ -6417,7 +6421,7 @@ Castilho|G|29caps|Brazil
 Caswain Mason|M|1caps|St. Vincent & Grenadinen
 Cata Díaz|D|12caps|Argentina
 Cătălin Carp|M|36caps|Moldova
-Cătălin Cîrjan|M|2caps|Romania
+Cătălin Cîrjan|M|5caps|Romania
 Cătălin Cursaru|F|1ig|Romania
 Cătălin Hîldan|M|8caps|Romania
 Cătălin Munteanu|M|17caps|Romania
@@ -6447,6 +6451,7 @@ Cecilio Lopes|F|0ig|Cape Verde
 Cecilio Waterman|M|4caps|Panama
 Čedomir Janevski|D|5caps|North Macedonia
 Čedomir Janevski|D|2caps|Yugoslavia
+Cédric Amissi|M|57caps|Burundi
 Cédric Bakambu|F|21ig|DR Congo
 Cédric Carrasso|G|1caps|France
 Cédric Coréa|M|8caps|Benin
@@ -7052,6 +7057,7 @@ Christophe Jallet|D|16caps|France
 Christophe Jaquet|D|3caps|Switzerland
 Christophe Lauwers|F|0ig|Belgium
 Christophe Lepoint|M|2caps|Belgium
+Christophe Nduwarugira|M|54caps|Burundi
 Christophe Ohrel|M|56caps|Switzerland
 Christophe Simon|D|4caps|Switzerland
 Christopher Allen|G|5caps|The Gambia
@@ -7098,6 +7104,7 @@ Christos Peppas|M|1caps|Greece
 Christos Pipinis|D|1caps|Greece
 Christos Poyiatzis|M|6caps|Cyprus
 Christos Terzanidis|M|27caps|Greece
+Christos Tzolis|F|10ig|Greece
 Christy Martin|M|1caps|Ireland
 Christy Martin|M|1caps|Ireland (pre-1950)
 Chrysostomos Michailidis|G|1caps|Greece
@@ -7801,7 +7808,7 @@ Daniel Berg Hestad|M|8caps|Norway
 Daniel Bertoni|M|31caps|Argentina
 Daniel Bierofka|M|3caps|Germany
 Daniel Bilos|M|3caps|Argentina
-Daniel Bîrligea|F|2ig|Romania
+Daniel Bîrligea|F|4ig|Romania
 Dániel Böde|F|5ig|Hungary
 Daniel Bogdanovic|F|1ig|Malta
 Daniel Bogusz|D|2caps|Poland
@@ -8128,7 +8135,7 @@ Darius Gvildys|D|11caps|Lithuania
 Darius Johnson|F|2ig|Grenada
 Darius Maciulevičius|M|38caps|Lithuania
 Darius Miceika|M|10caps|Lithuania
-Darius Olaru|M|28caps|Romania
+Darius Olaru|M|30caps|Romania
 Darius Regelskis|D|9caps|Lithuania
 Darius Sanajevas|D|6caps|Lithuania
 Darius Vassell|F|6ig|England
@@ -8385,7 +8392,7 @@ Dávid Márkvárt|M|3caps|Hungary
 David Marshall|G|47caps|Scotland
 David Martin|D|3caps|Northern Ireland
 David Martínez|F|0ig|Venezuela
-David Matei|M|2caps|Romania
+David Matei|M|3caps|Romania
 David Mathers|M|1caps|Scotland
 David Mbaihouloum|M|3caps|Chad
 David McCrae|F|0ig|Scotland
@@ -8418,6 +8425,7 @@ David Neres|F|1ig|Brazil
 David Nilsson|G|1caps|Sweden
 David Nish|D|5caps|England
 David Norman|M|51caps|Canada
+David Nshimirimana|D|28caps|Burundi
 David Nugent|F|4ig|England
 David Nyathi|D|45caps|South Africa
 David O'Leary|D|68caps|Ireland
@@ -8737,7 +8745,7 @@ Denis Shcherbitskiy|G|1caps|Belarus
 Denis Shchetkin|D|1caps|Kazakhstan
 Denis Suárez|M|1caps|Spain
 Denis Tsoumou|M|15caps|Congo
-Denis Vavro|D|34caps|Slovakia
+Denis Vavro|D|35caps|Slovakia
 Denis Wolf|M|15caps|Philippines
 Denis Zakaria|M|69caps|Switzerland
 Denis Zmeu|M|20caps|Moldova
@@ -8768,7 +8776,7 @@ Dennis Hodgetts|M|6caps|England
 Dennis Johnsen|F|1ig|Norway
 Dennis Lawrence|D|89caps|Trinidad and Tobago
 Dennis Lota|F|7ig|Zambia
-Dennis Man|F|11ig|Romania
+Dennis Man|F|13ig|Romania
 Dennis Marshall|D|19caps|Costa Rica
 Dennis Masina|M|36caps|Eswatini
 Dennis Mizzi|F|2ig|Malta
@@ -8930,6 +8938,7 @@ Didier Domi|D|14caps|France
 Didier Drogba|F|65ig|Cote d'Ivoire
 Didier Ernst|D|1caps|Belgium
 Didier Gigon|M|1caps|Switzerland
+Didier Kayumbagu|M|26caps|Burundi
 Didier Lamkel Zé|F|0ig|Cameroon
 Didier Menard|G|13caps|Haiti
 Didier Otokoré|M|8caps|Cote d'Ivoire
@@ -8973,6 +8982,7 @@ Diego Herrera|F|0ig|Ecuador
 Diego Kochen|G|5caps|United States
 Diego Lainez|F|3ig|Mexico
 Diego Latorre|F|1ig|Argentina
+Diego Laxalt|M|24caps|Uruguay
 Diego Llorente|D|10caps|Spain
 Diego López|G|1caps|Spain
 Diego López|D|39caps|Uruguay
@@ -9589,6 +9599,7 @@ Dudu|M|13caps|Brazil
 Dudu Aouate|G|78caps|Israel
 Dudu Cearense|M|11caps|Brazil
 Dudu Georgescu|F|21ig|Romania
+Dugary Ndabashinze|F|1ig|Burundi
 Duilio Davino|D|85caps|Mexico
 Duje Ćaleta-Car|D|23caps|Croatia
 Duje Cop|F|2ig|Croatia
@@ -10824,6 +10835,7 @@ Eric López|G|2caps|United States
 Eric McMordie|M|21caps|Northern Ireland
 Eric Molebatsi|M|4caps|Botswana
 Eric Mouloungui|F|6ig|Gabon
+Eric Ndizeye|D|13caps|Burundi
 Eric Nelson Sopha|G|33caps|Seychelles
 Éric Pécout|F|1ig|France
 Éric Rabésandratana|M|1caps|Madagascar
@@ -11974,7 +11986,7 @@ Filip Johansson|F|14ig|Sweden
 Filip Jørgensen|G|8caps|Denmark
 Filip Kasalica|M|11caps|Montenegro
 Filip Kiss|M|13caps|Slovakia
-Filip Kostić|M|72caps|Serbia
+Filip Kostić|M|76caps|Serbia
 Filip Krastev|F|1ig|Bulgaria
 Filip Lukšík|D|2caps|Slovakia
 Filip Madžovski|G|3caps|North Macedonia
@@ -12011,7 +12023,7 @@ Finn Seemann|F|4ig|Norway
 Finn Surman|D|5caps|New Zealand
 Finn Thorsen|D|48caps|Norway
 Finn Wiberg|F|5ig|Denmark
-Fiodar Lapavuchaŭ|G|19caps|Belarus
+Fiodar Lapavuchaŭ|G|21caps|Belarus
 Firas Al-Buraikan|F|9ig|Saudi Arabia
 Firas Al-Khatib|F|36ig|Syria
 Firas Ben Larbi|M|10caps|Tunisia
@@ -12020,6 +12032,7 @@ Firman Utina|M|67caps|Indonesia
 Firmin Sanou|D|36caps|Burkina Faso
 Fisnik Asllani|F|3ig|Kosovo
 Fisnik Gashi|F|0ig|Kosovo
+Fiston Abdul Razak|F|19ig|Burundi
 Fitzroy Henry|M|5caps|St. Kitts & Nevis
 Fitzroy Simpson|M|43caps|Jamaica
 Fizuli Mammedov|D|9caps|Azerbaijan
@@ -12083,6 +12096,7 @@ Florian Stahel|D|3caps|Switzerland
 Florian Thauvin|M|13caps|France
 Flórián Urbán|D|40caps|Hungary
 Florian Wirtz|M|48caps|Germany
+Floribert Ndayisaba|D|28caps|Burundi
 Florijan Matekalo|M|4caps|Croatia
 Florijan Matekalo|M|1caps|Yugoslavia
 Florimond Vanhalme|M|39caps|Belgium
@@ -12100,7 +12114,7 @@ florin petre|M|26caps|Romania
 Florin Prunea|G|40caps|Romania
 Florin Răducioiu|M|40caps|Romania
 Florin Ștefan|D|1caps|Romania
-Florin Tănase|M|28caps|Romania
+Florin Tănase|M|30caps|Romania
 Florin Tene|G|6caps|Romania
 Florindo Bearzotti|D|16caps|Argentina
 Florinel Coman|F|3ig|Romania
@@ -12565,7 +12579,7 @@ František Veselý|F|3ig|Czechoslovakia
 František Vlk|F|4ig|Czechoslovakia
 František Zlámal|G|1caps|Czechoslovakia
 Frantz Bertin|D|45caps|Haiti
-Frantzdy Pierrot|F|33ig|Haiti
+Frantzdy Pierrot|F|34ig|Haiti
 Franz Aigner|M|6caps|Austria
 Franz Beckenbauer|D|103caps|Germany
 Franz Binder|F|16ig|Austria
@@ -12676,6 +12690,7 @@ Frédéric Kanouté|F|23ig|Mali
 Frédéric Mendy|F|1ig|Senegal
 Frédéric Née|F|0ig|France
 Frédéric Nimani|F|2ig|Central African Republic
+Frédéric Nsabiyumva|D|53caps|Burundi
 Frédéric Page|D|14caps|Switzerland
 Frédéric Peiremans|M|3caps|Belgium
 Frédéric Pierre|M|8caps|Belgium
@@ -12794,6 +12809,7 @@ Fróði Benjaminsen|M|88caps|Faroe Islands
 Fuad Anwar|M|85caps|Saudi Arabia
 Fuad Ibrahim|F|1ig|Ethiopia
 Fuad Šašivarević|M|1caps|Bosnia-Herzegovina
+Fuadi Ndayisenga|M|28caps|Burundi
 Fuat Saner|M|3caps|Türkiye
 Fubao Li|F|6ig|China
 Fucheng Sun|F|1ig|China
@@ -12871,7 +12887,7 @@ Gabriel Heinze|D|73caps|Argentina
 Gabriel Høyland|F|3ig|Norway
 Gabriel Iancu|M|4caps|Romania
 Gabriel Jesus|F|19ig|Brazil
-Gabriel Magalhães|D|24caps|Brazil
+Gabriel Magalhães|D|26caps|Brazil
 Gabriel Mario Ogando|G|5caps|Argentina
 Gabriel Martinelli|F|5ig|Brazil
 Gabriel Melkam|D|4caps|Nigeria
@@ -12917,6 +12933,7 @@ Gadi Kinda|M|10caps|Israel
 Gaël Andonian|D|23caps|Armenia
 Gaël Bigirimana|M|22caps|Burundi
 Gaël Clichy|D|20caps|France
+Gaël Duhayindavyi|M|49caps|Burundi
 Gaël Germany|D|34caps|Martinique
 Gaël Givet|D|12caps|France
 Gaël Kakuta|M|27caps|DR Congo
@@ -13453,6 +13470,7 @@ Gerald Taylor|D|9caps|Costa Rica
 Gerald Vanenburg|M|42caps|Netherlands
 Gerald Willfurth|M|30caps|Austria
 Gerald Young|D|1caps|England
+Geraldão|D|8caps|Brazil
 Geraldo|F|2ig|Angola
 Geraldo|M|10caps|Mozambique
 Geraldo Cleofas Dias Alves|M|6caps|Brazil
@@ -13765,6 +13783,7 @@ Gilbert Fesselet|D|5caps|Switzerland
 Gilbert Fiamenyo|F|1ig|Ghana
 Gilbert Gress|F|0ig|France
 Gilbert Jean-Baptiste|D|6caps|Haiti
+Gilbert Kaze|D|13caps|Burundi
 Gilbert Le Chenadec|D|1caps|France
 Gilbert Mushangazhike|F|4ig|Zimbabwe
 Gilbert Prilasnig|D|16caps|Austria
@@ -14286,6 +14305,7 @@ Grzegorz Sandomierski|G|3caps|Poland
 Grzegorz Szamotulski|G|13caps|Poland
 Grzegorz Tomala|G|1caps|Poland
 Guadalupe Castañeda|D|7caps|Mexico
+Gualberto Fernández|G|11caps|El Salvador
 Gualberto Mojica|M|14caps|Bolivia
 Guan He|D|6caps|China
 Guangming Gu|M|7caps|China
@@ -14509,6 +14529,7 @@ Gusztáv Szepesi|D|5caps|Hungary
 Guti|M|14caps|Spain
 Guus Dräger|M|13caps|Netherlands
 Guus Haak|D|14caps|Netherlands
+Guus Til|M|11caps|Netherlands
 Guus van Hecking Colenbrander|D|1caps|Netherlands
 Güven Güneri|F|0ig|Türkiye
 Güven Önüt|F|0ig|Türkiye
@@ -14874,7 +14895,7 @@ Hans Tetzner|F|0ig|Netherlands
 Hans Tibulski|F|0ig|Germany
 Hans Tilkowski|G|39caps|Germany
 Hans van Breukelen|G|73caps|Netherlands
-Hans Vanaken|M|40caps|Belgium
+Hans Vanaken|M|45caps|Belgium
 Hans Venneker|G|4caps|Netherlands
 Hans Vonk|G|43caps|South Africa
 Hans Walzhofer|F|0ig|Austria
@@ -15498,6 +15519,7 @@ Henry Martin|F|0ig|England
 Henry Martin|F|11ig|Mexico
 Henry McCully|F|1ig|United States
 Henry Medina|D|18caps|Guatemala
+Henry Msanga|M|17caps|Burundi
 Henry Müller|D|9caps|Germany
 Henry Nwosu|M|60caps|Nigeria
 Henry Onwuzuruike|M|5caps|Nigeria
@@ -15995,6 +16017,7 @@ Hussein Al-Sadiq|G|64caps|Saudi Arabia
 Hussein Ammouta|M|5caps|Morocco
 Hussein Ibrahim Adan|D|5caps|Somalia
 Hussein Saeed|F|78ig|Iraq
+Hussein Shabani|M|34caps|Burundi
 Hussein Sulaimani|D|134caps|Saudi Arabia
 Hussein Yasser|M|69caps|Qatar
 Hussein Zein|D|28caps|Lebanon
@@ -16097,7 +16120,8 @@ Ian Wallace|F|1ig|Scotland
 Ian Walsh|F|7ig|Wales
 Ian Wilson|M|5caps|Scotland
 Ian Wright|F|9ig|England
-Ianis Hagi|M|54caps|Romania
+Ianis Hagi|M|59caps|Romania
+Ianis Stoica|M|1caps|Romania
 Ianis Zicu|M|12caps|Romania
 Iasmin Latovlevici|D|12caps|Romania
 Ib Mohr Olsen|D|1caps|Faroe Islands
@@ -16118,6 +16142,7 @@ Ibrahim Alhassan|M|3caps|Nigeria
 Ibrahim Amada|M|42caps|Madagascar
 Ibrahim Aoudou|D|18caps|Cameroon
 Ibrahim Bá|M|8caps|France
+Ibrahim Bayesh|M|82caps|Iraq
 Ibrahim Biogradlić|D|1caps|Yugoslavia
 Ibrahim Diakité|D|9caps|Guinea
 Ibrahim Diaky|M|1caps|Cote d'Ivoire
@@ -16535,6 +16560,7 @@ Ingo Porges|M|1caps|Germany
 Ingolf Olsen|M|1caps|Norway
 Ingolf Pedersen|G|19caps|Norway
 Ingvar Dalhaug|F|0ig|Norway
+Ingvar Flink|M|5caps|Sweden
 Ingvar Gärd|D|6caps|Sweden
 Ingvar Rydell|F|9ig|Sweden
 Ingvar Svahn|M|19caps|Sweden
@@ -16585,7 +16611,7 @@ Ionuț Mazilu|F|4ig|Romania
 Ionuț Neagu|M|3caps|Romania
 Ionuț Nedelcearu|D|27caps|Romania
 Ionuț Rada|D|4caps|Romania
-Ionuț Radu|G|9caps|Romania
+Ionuț Radu|G|11caps|Romania
 Iosefa Maposua|D|5caps|Samoa
 Iosefo Verevou|M|10caps|Fiji
 Iosif Bartha|D|11caps|Romania
@@ -16944,7 +16970,7 @@ Ivan Ordets|D|12caps|Ukraine
 Ivan Paskov|D|1caps|Bulgaria
 Ivan Pavlica|F|0ig|Yugoslavia
 Ivan Pelizzoli|G|2caps|Italy
-Ivan Perišić|F|38ig|Croatia
+Ivan Perišić|F|41ig|Croatia
 Ivan Petryak|F|0ig|Ukraine
 Ivan Previtali|M|11caps|Switzerland
 Ivan Privalov|M|1caps|Soviet Union
@@ -19740,6 +19766,7 @@ Jordi Cruyff|F|1ig|Netherlands
 Jordi Escura|D|65caps|Andorra
 Jordi Lamelas|M|1caps|Andorra
 Jordi Lardín|M|3caps|Spain
+Jordi Liongola|F|1ig|Burundi
 Jordon Ibe|F|0ig|England
 Jordon Mutch|M|1caps|England
 Jordy Brouwer|F|0ig|Netherlands
@@ -20097,6 +20124,7 @@ José Manfredi Portillo|M|1caps|El Salvador
 José Manuel Abundis|F|11ig|Mexico
 José Manuel de la Torre|M|28caps|Mexico
 José Manuel González Hernández|G|3caps|El Salvador
+José Manuel López|F|1ig|Argentina
 José Manuel Martínez Toral|D|1caps|Spain
 José Manuel Martins|F|4ig|Portugal
 José Manuel Moreno|M|34caps|Argentina
@@ -20385,6 +20413,7 @@ Joseph Mora|D|21caps|Costa Rica
 Joseph Musch|M|24caps|Belgium
 Joseph Musonda|D|108caps|Zambia
 Joseph N'Do|M|21caps|Cameroon
+Joseph Ndo|M|21caps|Cameroon
 Joseph Nelis|F|2ig|Belgium
 Joseph Ngwenya|F|0ig|Zimbabwe
 Joseph Okumu|D|16caps|Kenya
@@ -20473,6 +20502,7 @@ Josko Gvardiol|D|56caps|Croatia
 Joško Jeličić|M|1caps|Croatia
 Joško Popović|F|1ig|Croatia
 Joško Vidošević|F|0ig|Yugoslavia
+Jospin Nshimirimana|M|14caps|Burundi
 Josta Dladla|M|6caps|South Africa
 Jostein Flo|F|11ig|Norway
 Josua Mejías|D|4caps|Venezuela
@@ -21419,6 +21449,7 @@ Karim Laribi|M|2caps|Tunisia
 Karim Maroc|M|22caps|Algeria
 Karim Matmour|M|30caps|Algeria
 Karim Mohammed|M|90caps|Iraq
+Karim Niizigiyimana|D|64caps|Burundi
 Karim Onisiwo|F|1ig|Austria
 Karim Saddam|F|6ig|Iraq
 Karim Saïdi|D|18caps|Tunisia
@@ -22148,11 +22179,11 @@ Kiril Yovovich|F|0ig|Bulgaria
 Kirill Kaplenko|M|10caps|Belarus
 Kirill Nababkin|D|5caps|Russia
 Kirill Pavlyuchek|D|3caps|Belarus
-Kirill Pechenin|D|51caps|Belarus
+Kirill Pechenin|D|53caps|Belarus
 Kirill Pryadkin|G|8caps|Kyrgyzstan
-Kirill Zinovich|M|1caps|Belarus
+Kirill Zinovich|M|2caps|Belarus
 Kirk Broadfoot|D|4caps|Scotland
-Kiryl Homanaŭ|M|6caps|Belarus
+Kiryl Homanaŭ|M|8caps|Belarus
 Kisho Yano|F|2ig|Japan
 Kit Lawlor|F|0ig|Ireland
 Kit Symons|D|36caps|Wales
@@ -22818,6 +22849,7 @@ László Szokolai|M|12caps|Hungary
 László Wukovics|F|0ig|Hungary
 László Zsidai|M|3caps|Hungary
 Latif Yalınlı|F|3ig|Türkiye
+Laudy Mavugo|F|5ig|Burundi
 Laurén|D|24caps|Cameroon
 Laurent Agouazi|M|2caps|Algeria
 Laurent Banady|D|1caps|Burkina Faso
@@ -23351,7 +23383,7 @@ Liridon Leçi|D|1caps|Albania
 Lirim Kastrati|F|1ig|Kosovo
 Lisandro López|F|1ig|Argentina
 Lisandro Martínez|D|38caps|Argentina
-Lisav Eissat|D|4caps|Romania
+Lisav Eissat|D|7caps|Romania
 Lisheng Liao|M|6caps|China
 Lito|F|30ig|Cape Verde
 Lito|M|2caps|Portugal
@@ -23578,6 +23610,7 @@ Lucas Castromán|M|5caps|Argentina
 Lucas Cavallini|F|19ig|Canada
 Lucas Chevalier|G|6caps|France
 Lucas Digne|D|64caps|France
+Lucas Estella Perri|G|1caps|Brazil
 Lucas Gourna-Douath|M|3caps|France
 Lucas Hernandez|D|42caps|France
 Lucas Høgsberg|D|2caps|Denmark
@@ -24780,6 +24813,7 @@ Marco Vélez|D|13caps|Puerto Rico
 Marco Verratti|M|55caps|Italy
 Marco Villaseca|M|9caps|Chile
 Marco Walker|D|10caps|Switzerland
+Marco Weymans|D|16caps|Burundi
 Marco Wölfli|G|24caps|Switzerland
 Marco Zoro|D|22caps|Cote d'Ivoire
 Marco Zwyssig|D|20caps|Switzerland
@@ -25114,6 +25148,7 @@ Marius Bilașco|F|0ig|Romania
 Marius Broholm|F|2ig|Norway
 Marius Bruat|M|1caps|France
 Marius Constantin|D|4caps|Romania
+Marius Corbu|M|2caps|Romania
 Marius Fausta|G|13caps|Guadeloupe
 Marius Hiller|F|1ig|Germany
 Marius Høibråten|D|7caps|Norway
@@ -25121,7 +25156,7 @@ Marius Johnsen|D|7caps|Norway
 Marius Lăcătuș|M|84caps|Romania
 Marius Lode|D|2caps|Norway
 Marius Măldărășanu|M|8caps|Romania
-Marius Marin|M|35caps|Romania
+Marius Marin|M|36caps|Romania
 Marius Niculae|F|15ig|Romania
 Marius Papšys|M|6caps|Lithuania
 Marius Popa|G|2caps|Romania
@@ -25613,7 +25648,7 @@ Mate Males|M|1caps|Croatia
 Máté Pátkai|M|23caps|Hungary
 Mate Vatsadze|F|4ig|Georgia
 Máté Vida|M|6caps|Hungary
-Matei Ilie|D|2caps|Romania
+Matei Ilie|D|5caps|Romania
 Matej Chalus|D|1caps|Czech Republic
 Matěj Jurásek|F|1ig|Czech Republic
 Matej Krajčík|D|18caps|Slovakia
@@ -25964,7 +25999,7 @@ Max Breunig|D|9caps|Germany
 Max Charbit|M|4caps|France
 Max Crocombe|G|12caps|New Zealand
 Max Davis|M|1caps|New Zealand
-Max Ebong|M|62caps|Belarus
+Max Ebong|M|64caps|Belarus
 Max Gablonsky|F|0ig|Germany
 Max Galler|M|5caps|Switzerland
 Max Gold|D|2caps|Austria
@@ -26348,7 +26383,7 @@ Michael O'Neill|M|31caps|Northern Ireland
 Michael Obafemi|F|2ig|Ireland
 Michael Obiku|F|1ig|Nigeria
 Michael Odibe|D|1caps|Nigeria
-Michael Olise|F|4ig|France
+Michael Olise|F|11ig|France
 Michael Orozco|D|29caps|United States
 Michael Owen|F|40ig|England
 Michael Parkhurst|D|25caps|United States
@@ -28511,7 +28546,7 @@ Nicolas Weber|F|0ig|Switzerland
 Nicolò Barella|M|73caps|Italy
 Nicolò Fagioli|M|7caps|Italy
 Nicolò Zaniolo|M|19caps|Italy
-Nicușor Bancu|D|49caps|Romania
+Nicușor Bancu|D|56caps|Romania
 Nidal Čelik|D|2caps|Bosnia-Herzegovina
 Niek Michel|G|1caps|Netherlands
 Niel Hans|F|5ig|Papua New Guinea
@@ -29225,7 +29260,7 @@ Oli|F|1ig|Spain
 Óli Johannesen|D|83caps|Faroe Islands
 Oli McBurnie|F|0ig|Scotland
 Olim Navkarov|F|2ig|Uzbekistan
-Olimpiu Moruțan|M|18caps|Romania
+Olimpiu Moruțan|M|20caps|Romania
 Oliver Abildgaard|M|1caps|Denmark
 Oliver Acquah|D|5caps|Ghana
 Oliver Antman|F|7ig|Finland
@@ -29335,8 +29370,10 @@ Omar Larrosa|M|11caps|Argentina
 Omar Marmoush|F|13ig|Egypt
 Omar Mascarell|M|4caps|Equatorial Guinea
 Omar Méndez|F|2ig|Uruguay
+Omar Moussa|D|23caps|Burundi
 Omar Nazar|M|4caps|Afghanistan
 Omar Nejjary|M|1caps|Morocco
+Omar Ngandu|D|12caps|Burundi
 Omar Ortiz|G|1caps|Mexico
 Omar Oucief|M|5caps|Algeria
 Omar Pérez|F|1ig|Uruguay
@@ -29398,6 +29435,7 @@ Ondřej Zmrzlý|D|2caps|Czech Republic
 Oneeleng Radikara|D|1caps|Botswana
 Onel Hernández|F|4ig|Cuba
 Öner Kılıç|F|0ig|Türkiye
+Onésime Rukundo|G|16caps|Burundi
 Ong Kim Swee|M|5caps|Malaysia
 Oniel Fisher|D|25caps|Jamaica
 Onur Ayık|F|0ig|Türkiye
@@ -29619,7 +29657,7 @@ Otabek Shamuradov|M|1caps|Uzbekistan
 Otakar Mazal|F|3ig|Czechoslovakia
 Otakar Nožíř|M|2caps|Czechoslovakia
 Otar Gabelia|G|1caps|Soviet Union
-Otar Kakabadze|M|77caps|Georgia
+Otar Kakabadze|M|83caps|Georgia
 Otar Khizaneishvili|D|20caps|Georgia
 Otávio|M|22caps|Portugal
 Otávio Fantoni|M|1caps|Italy
@@ -29651,7 +29689,7 @@ Otto Fredrikson|G|13caps|Finland
 Otto Hantschick|D|2caps|Germany
 Otto Harder|F|14ig|Germany
 Otto Hemele|F|4ig|Czechoslovakia
-Otto Hindrich|G|2caps|Romania
+Otto Hindrich|G|6caps|Romania
 Otto Hofbauer|M|2caps|Austria
 Otto Höss|F|2ig|Austria
 Otto Janczik|G|2caps|Austria
@@ -29838,6 +29876,7 @@ Pablo Piatti|M|1caps|Argentina
 Pablo Pintos|D|1caps|Uruguay
 Pablo Rosario|M|5caps|Dominican Republic
 Pablo Rosario|M|1caps|Netherlands
+Pablo Rotchen|D|4caps|Argentina
 Pablo Sarabia|F|9ig|Spain
 Pablo Thiam|M|31caps|Guinea
 Pablo Velázquez|F|0ig|Paraguay
@@ -30195,7 +30234,7 @@ Patterson Daudau|F|4ig|Solomon Islands
 Patxi Ferreira|D|2caps|Spain
 Patxi Salinas|D|2caps|Spain
 Paty Yeye Lenkebe|D|1caps|DR Congo
-Pau Cubarsí|D|17caps|Spain
+Pau Cubarsí|D|25caps|Spain
 Pau Torres|D|24caps|Spain
 Pauke Meijers|D|1caps|Netherlands
 Paul Adado|D|4caps|Togo
@@ -31149,6 +31188,7 @@ Pierre Kogel|G|1caps|Belgium
 Pierre Korb|F|2ig|France
 Pierre Kugogne|D|11caps|Tahiti
 Pierre Kunde|M|42caps|Cameroon
+Pierre Kwizera|M|46caps|Burundi
 Pierre Laigle|M|8caps|France
 Pierre Landry Kabore|F|3ig|Burkina Faso
 Pierre Larsen|M|17caps|Denmark
@@ -31508,7 +31548,7 @@ Radostin Kishishev|M|88caps|Bulgaria
 Radovan Hromádko|F|0ig|Czech Republic
 Radovan Krivokapić|M|4caps|Serbia and Montenegro
 Radovan Radaković|G|2caps|Serbia and Montenegro
-Radu Drăgușin|D|32caps|Romania
+Radu Drăgușin|D|34caps|Romania
 Radu Gînsari|F|7ig|Moldova
 Radu Niculescu|F|2ig|Romania
 Radu Nunweiller|M|42caps|Romania
@@ -31832,6 +31872,7 @@ Rashad Sadygov|D|110caps|Azerbaijan
 Rashed Al-Mugren|G|1caps|Saudi Arabia
 Rashed Al-Tumi|G|3caps|Malta
 Rashid Al-Dosari|M|114caps|Bahrain
+Rashid Léon Harerimana|D|33caps|Burundi
 Rashid Rakhimov|D|4caps|Russia
 Rashid Rakhimov|D|1caps|Tajikistan
 Rashidi Yekini|F|37ig|Nigeria
@@ -31916,7 +31957,7 @@ Raul Moreira|D|1caps|Portugal
 Raúl Muñoz|D|7caps|Chile
 Raúl Noriega|D|27caps|Ecuador
 Raúl Olivares|G|1caps|Chile
-Raul Opruț|D|4caps|Romania
+Raul Opruț|D|5caps|Romania
 Raúl Ormeño|M|12caps|Chile
 Raul Otero|D|9caps|Uruguay
 Raúl Páez|F|0ig|Argentina
@@ -32004,7 +32045,7 @@ Razak Pimpong|M|10caps|Ghana
 Razmik Grigoryan|M|14caps|Armenia
 Razundara Tjikuzu|D|47caps|Namibia
 Răzvan Cociș|M|51caps|Romania
-Răzvan Marin|M|75caps|Romania
+Răzvan Marin|M|79caps|Romania
 Răzvan Pădurețu|M|1caps|Romania
 Răzvan Raț|D|113caps|Romania
 Răzvan Stanca|G|1caps|Romania
@@ -33122,7 +33163,7 @@ Romaine Sawyers|M|51caps|St. Kitts & Nevis
 Roman Adamov|F|0ig|Russia
 Roman Aparicio|D|4caps|Aruba
 Roman Bednar|F|1ig|Czech Republic
-Roman Begunov|D|14caps|Belarus
+Roman Begunov|D|15caps|Belarus
 Roman Berezovskiy|G|94caps|Armenia
 Roman Bezjak|F|5ig|Slovenia
 Roman Bezus|M|24caps|Ukraine
@@ -33188,7 +33229,7 @@ Romas Mažeikis|D|19caps|Lithuania
 Romauld Aguillera|M|2caps|Trinidad and Tobago
 Romell Brathwaite|D|21caps|Barbados
 Romell Gumbs|D|2caps|Anguilla
-Romelu Lukaku|F|93ig|Belgium
+Romelu Lukaku|F|94ig|Belgium
 Romeo Benetti|M|55caps|Italy
 Roméo Beney|F|0ig|Switzerland
 Romeo Castelen|F|1ig|Netherlands
@@ -33819,6 +33860,7 @@ Saïd Makasi|F|8ig|Rwanda
 Said Maulid|F|0ig|Tanzania
 Said Suwailim Al Shoon|D|41caps|Oman
 Saidi Ndikumana|D|12caps|Burundi
+Saidi Ntibazonkiza|M|38caps|Burundi
 Saido Berahino|F|10ig|Burundi
 Saidou Panandetiguiri|D|60caps|Burkina Faso
 Saïdou Sow|D|24caps|Guinea
@@ -34573,6 +34615,7 @@ Selâhattin Karasu|M|1caps|Türkiye
 Selahattin Özbir|D|2caps|Türkiye
 Selçuk Şahin|M|25caps|Türkiye
 Selçuk Yula|F|4ig|Türkiye
+Selemani Ndikumana|F|12ig|Burundi
 Selim Amallah|M|37caps|Morocco
 Selim Ben Djemia|D|4caps|Tunisia
 Selim Benachour|M|44caps|Tunisia
@@ -35048,6 +35091,7 @@ Sharbel Touma|M|2caps|Sweden
 Shareef Adnan|D|3caps|Palestine
 Shariman Che Omar|D|1caps|Malaysia
 Shashi Isaac|M|24caps|St. Kitts & Nevis
+Shasiri Nahimana|M|52caps|Burundi
 Shaun Bartlett|F|28ig|South Africa
 Shaun Baxter|D|7caps|New Zealand
 Shaun Cummings|D|3caps|Jamaica
@@ -35567,7 +35611,7 @@ Sotiris Konstantinidis|M|3caps|Greece
 Sotiris Kyrgiakos|D|61caps|Greece
 Sotiris Ninis|M|33caps|Greece
 Souffian El Karouani|D|6caps|Morocco
-Soufiane Bouftini|D|10caps|Morocco
+Soufiane Bouftini|D|17caps|Morocco
 Soufiane Chakla|D|4caps|Morocco
 Soufiane Rahimi|F|14ig|Morocco
 Souheil Ben Radhia|D|3caps|Tunisia
@@ -35868,6 +35912,7 @@ Stepan Vachousek|M|23caps|Czech Republic
 Stepan Yurchishyn|F|1ig|Soviet Union
 Stephan Ambrosius|D|2caps|Ghana
 Stephan Andersen|G|30caps|Denmark
+Stephan Daczkowski|G|2caps|France
 Stéphan Dakowski|G|2caps|France
 Stephan David|M|8caps|Trinidad and Tobago
 Stephan El Shaarawy|F|7ig|Italy
@@ -37292,7 +37337,7 @@ Tomáš Bobček|F|1ig|Slovakia
 Tomás Boy|M|52caps|Mexico
 Tomas Brolin|F|26ig|Sweden
 Tomás Campa|M|7caps|Mexico
-Tomas Chory|F|6ig|Czech Republic
+Tomas Chory|F|7ig|Czech Republic
 Tomas Cvancara|F|1ig|Czech Republic
 Tomas Dabo|D|6caps|Guinea-Bissau
 Tomas Danilevičius|F|19ig|Lithuania
@@ -37626,7 +37671,7 @@ Tony Roberts|G|2caps|Wales
 Tony Rowley|F|0ig|Wales
 Tony Sanneh|D|43caps|United States
 Tony Sibley|D|48caps|New Zealand
-Tony Strata|D|1caps|Romania
+Tony Strata|D|3caps|Romania
 Tony Sylva|G|83caps|Senegal
 Tony Tchani|M|1caps|United States
 Tony Toklomety|D|16caps|Benin
@@ -37722,7 +37767,7 @@ Toto Tamuz|F|2ig|Israel
 Toy|F|0ig|Cape Verde
 Toyohito Mochizuki|D|2caps|Japan
 Tozé|F|0ig|Portugal
-Trafim Mieĺničenka|M|13caps|Belarus
+Trafim Mieĺničenka|M|15caps|Belarus
 Traian Ionescu|G|5caps|Romania
 Traian Iordache|F|0ig|Romania
 Traian Ivănescu|D|1caps|Romania
@@ -37819,7 +37864,7 @@ Tsz Chun Leung|M|5caps|Hongkong
 Tu-yong Chae|F|0ig|Korea, North
 Tuấn Hải Phạm|F|5ig|Vietnam
 Tucker Croft|F|1ig|Ireland (pre-1950)
-Tudor Băluță|D|14caps|Romania
+Tudor Băluță|D|17caps|Romania
 Tudor Paraschiva|F|2ig|Romania
 Tudorel Cristea|M|9caps|Romania
 Tudorel Stoica|M|15caps|Romania
@@ -37944,7 +37989,7 @@ Uladzimir Khvashchynski|F|1ig|Belarus
 Uladzimir Makowski|F|4ig|Belarus
 Uladzimir Shuneyka|D|23caps|Belarus
 Uladzimir Zhuravel|D|11caps|Belarus
-Uladzislaŭ Kalinin|D|10caps|Belarus
+Uladzislaŭ Kalinin|D|11caps|Belarus
 Ulf Eriksson|M|34caps|Sweden
 Ulf Karlsen|D|3caps|Norway
 Ulf Kirsten|F|14ig|East Germany
@@ -38174,7 +38219,7 @@ Valeri Broshin|M|3caps|Soviet Union
 Valeri Broshin|M|11caps|Turkmenistan
 Valeri Dikarev|D|3caps|Soviet Union
 Valeri Domovchiyski|F|2ig|Bulgaria
-Valeri Gromyko|M|37caps|Belarus
+Valeri Gromyko|M|39caps|Belarus
 Valeri Karpin|M|1caps|CIS
 Valeri Karpin|M|1caps|Soviet Union
 Valeri Kleymyonov|G|2caps|CIS
@@ -38209,7 +38254,7 @@ Valeriu Ciupercă|M|1caps|Moldova
 Valeriu Niculescu|F|1ig|Romania
 Valeriy Abramidze|D|6caps|Georgia
 Valeriy Berezovskiy|F|1ig|Kyrgyzstan
-Valeriy Bocherov|M|23caps|Belarus
+Valeriy Bocherov|M|25caps|Belarus
 Valeriy Bondar|D|5caps|Ukraine
 Valeriy Chizhov|G|1caps|Russia
 Valeriy Chuperka|M|1caps|Russia
@@ -38228,6 +38273,7 @@ Valery Kechinov|F|2ig|Russia
 Valery Kechinov|F|0ig|Uzbekistan
 Valery Korolenkov|M|5caps|Soviet Union
 Valéry Mézague|M|5caps|Cameroon
+Valery Nahayo|D|23caps|Burundi
 Valery Strypeykis|F|0ig|Belarus
 Valery Voronin|M|63caps|Soviet Union
 Valery Vyalichka|F|0ig|Belarus
@@ -38369,6 +38415,7 @@ Velimir Zajec|M|36caps|Yugoslavia
 Veliyan Parushev|D|5caps|Bulgaria
 Velizar Dimitrov|M|31caps|Bulgaria
 Veljko Birmancevic|F|0ig|Serbia
+Veljko Paunović|F|1ig|Serbia and Montenegro
 Veljko Paunovićhshsjs|F|1ig|Serbia and Montenegro
 Velko Yotov|F|1ig|Bulgaria
 Venancio Pérez García|F|4ig|Spain
@@ -38605,7 +38652,7 @@ Viktor Tegelhoff|F|0ig|Slovakia
 Viktor Terentiev|F|2ig|Ukraine
 Viktor Trenevski|M|17caps|North Macedonia
 Viktor Tsarev|M|12caps|Soviet Union
-Viktor Tsyhankov|M|67caps|Ukraine
+Viktor Tsyhankov|M|71caps|Ukraine
 Viktor Vasin|D|13caps|Russia
 Viktor Voroshilov|F|1ig|Soviet Union
 Viktor Weißenbacher|F|1ig|Germany
@@ -38692,7 +38739,7 @@ Viorel Nicoară|M|1caps|Romania
 Viorel Tănase|M|1caps|Romania
 Viorel Turcu|M|7caps|Romania
 Vioresin Sinani|F|1ig|Albania
-Virgil Ghiță|D|10caps|Romania
+Virgil Ghiță|D|12caps|Romania
 Virgil van Dijk|D|100caps|Netherlands
 Virgílio|F|0ig|Portugal
 Virgilio Fossati|M|12caps|Italy
@@ -38781,7 +38828,7 @@ Vivinho|F|1ig|Brazil
 Vjačeslavs Ževnerovičs|F|0ig|Latvia
 Vjekoslav Župančić|D|1caps|Yugoslavia
 Vlad Chiricheș|M|78caps|Romania
-Vlad Dragomir|M|8caps|Romania
+Vlad Dragomir|M|13caps|Romania
 Vlad Munteanu|M|1caps|Romania
 Vlada Avramov|G|2caps|Serbia
 Vlada Stošić|M|1caps|Yugoslavia
@@ -38873,6 +38920,7 @@ Vladimir Matijević|D|3caps|Yugoslavia
 Vladimir Mishin|D|1caps|Russia
 Vladimir Niederhaus|F|1ig|Kazakhstan
 Vladimir Niederhaus|F|0ig|Russia
+Vladimir Niyonkuru|G|26caps|Burundi
 Vladimir Pascal|M|2caps|Haiti
 Vladimir Petrov|D|3caps|Soviet Union
 Vladimir Petrović|M|34caps|Yugoslavia
@@ -38886,7 +38934,7 @@ Vladimir Rodic|F|0ig|Montenegro
 Vladimir Ryzhkin|F|0ig|Soviet Union
 Vladimir Sakharov|F|0ig|Soviet Union
 Vladimir Sarayev|D|2caps|Soviet Union
-Vladimir Screciu|M|8caps|Romania
+Vladimir Screciu|M|11caps|Romania
 Vladimir Shabrov|F|2ig|Soviet Union
 Vladimir Shcherbakov|F|0ig|Soviet Union
 Vladimir Shishelov|F|11ig|Uzbekistan
@@ -39342,7 +39390,7 @@ Wes Burns|M|10caps|Wales
 Wes Hoolahan|M|43caps|Ireland
 Wes McLeod|D|17caps|Canada
 Wes Morgan|D|30caps|Jamaica
-Wesley|D|3caps|Brazil
+Wesley|D|8caps|Brazil
 Wesley Fofana|D|5caps|France
 Wesley Hoedt|D|6caps|Netherlands
 Wesley Jobello|F|1ig|Martinique
@@ -40573,7 +40621,7 @@ Zakaria Labyad|M|6caps|Morocco
 Zakaria Naidji|F|0ig|Algeria
 Zakaria Zerouali|D|2caps|Morocco
 Zakarya Bergdich|D|19caps|Morocco
-Zakhar Volkov|D|30caps|Belarus
+Zakhar Volkov|D|32caps|Belarus
 Zakir Berdikulov|M|2caps|Tajikistan
 Zakir Djalilov|G|29caps|Kyrgyzstan
 Zalán Vancsa|F|0ig|Hungary
@@ -40893,4 +40941,4 @@ Zygmunt Maszczyk|M|23caps|Poland
 Đovani Roso|M|19caps|Croatia
 Đức Chung Mai|F|0ig|Vietnam
 Đuka Agić|D|1caps|Yugoslavia
-Αrda Güler|M|36caps|Türkiye
+Αrda Güler|M|38caps|Türkiye
